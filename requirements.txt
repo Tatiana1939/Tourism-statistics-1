@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+scikit-learn
+plotly
+pypdf
+nbformat
+nbclient
+ipykernel
+networkx
