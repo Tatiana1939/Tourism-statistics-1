@@ -1,0 +1,11 @@
+﻿Столбец,Тип при чтении,Роль,Пропуски,"Доля пропусков, %"
+region,object,Категориальный,0,0.0
+type,object,Категориальный,0,0.0
+period,object,Время,0,0.0
+bed_occupancy,float64,Числовой,0,0.0
+bed_places,float64,Числовой,0,0.0
+establishments,float64,Числовой,0,0.0
+night_price,float64,Числовой,0,0.0
+room_occupancy,float64,Числовой,0,0.0
+room_price,float64,Числовой,0,0.0
+rooms,float64,Числовой,0,0.0

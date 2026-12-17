@@ -1,0 +1,7 @@
+region,series,peak_month,top3_matches,bottom3_matches,spearman
+Lapland,calendar,12,3,3,1.0
+Lapland,Total Number of passengers,12,3,2,0.7832167832167832
+Lapland,International Number of passengers,12,2,1,0.8251748251748254
+Uusimaa,calendar,7,3,3,0.9860139860139862
+Uusimaa,Total Number of passengers,7,3,2,0.8951048951048951
+Uusimaa,International Number of passengers,7,3,2,0.9160839160839163

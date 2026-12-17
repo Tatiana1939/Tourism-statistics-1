@@ -1,0 +1,78 @@
+{
+  "query": [
+    {
+      "code": "ilma_2_20200217-lasema",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "EFHK",
+          "EFRO",
+          "EFKT",
+          "EFIV",
+          "EFET",
+          "EFKE"
+        ]
+      }
+    },
+    {
+      "code": "ilma_3_20200217",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "SSS"
+        ]
+      }
+    },
+    {
+      "code": "ilma_1_20200217",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "1"
+        ]
+      }
+    },
+    {
+      "code": "timeperiod_m",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "2019M01",
+          "2019M02",
+          "2019M03",
+          "2019M04",
+          "2019M05",
+          "2019M06",
+          "2019M07",
+          "2019M08",
+          "2019M09",
+          "2019M10",
+          "2019M11",
+          "2019M12"
+        ]
+      }
+    },
+    {
+      "code": "ilma_2_20200217-lahtopaateasema",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "SSS",
+          "KV000"
+        ]
+      }
+    },
+    {
+      "code": "contentscode",
+      "selection": {
+        "filter": "item",
+        "values": [
+          "matkustajat"
+        ]
+      }
+    }
+  ],
+  "response": {
+    "format": "csv"
+  }
+}

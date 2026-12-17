@@ -1,0 +1,13 @@
+﻿Столбец,Тип при чтении,Роль,Пропуски,"Доля пропусков, %"
+YearInfo,int64,Время,0,0.0
+MonthInfo,int64,Время,0,0.0
+ProvinceID,int64,Категориальный,0,0.0
+CityType,object,Категориальный,0,0.0
+Province,object,Категориальный,0,0.0
+InternalAmount,int64,Числовой,0,0.0
+InternalIncome,float64,Числовой,0,0.0
+ForeignerInternalAmount,int64,Числовой,0,0.0
+ForeignersinternalIncome,float64,Числовой,0,0.0
+RoomRate,float64,Числовой,0,0.0
+OR,float64,Числовой,0,0.0
+ORTotal,float64,Числовой,0,0.0

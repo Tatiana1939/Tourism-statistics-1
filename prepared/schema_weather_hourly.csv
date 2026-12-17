@@ -1,0 +1,11 @@
+﻿Столбец,Тип при чтении,Роль,Пропуски,"Доля пропусков, %"
+time,object,Время,0,0.0
+temperature_2m,float64,Числовой,0,0.0
+relative_humidity_2m,int64,Числовой,0,0.0
+cloud_cover,int64,Числовой,0,0.0
+weather_code,int64,Категориальный,0,0.0
+rain,float64,Числовой,0,0.0
+snowfall,float64,Числовой,0,0.0
+wind_speed_10m,float64,Числовой,0,0.0
+region,object,Категориальный,0,0.0
+hour_gmt,int32,Категориальный,0,0.0

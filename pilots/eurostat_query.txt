@@ -1,0 +1,1 @@
+https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_par_fi?lang=en&freq=M&unit=PAS&tra_meas=PAS_CRD_ARR&sinceTimePeriod=2015-01&untilTimePeriod=2019-12

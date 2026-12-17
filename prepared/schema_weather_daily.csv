@@ -1,0 +1,5 @@
+﻿Столбец,Тип при чтении,Роль,Пропуски,"Доля пропусков, %"
+time,object,Время,0,0.0
+daylight_duration,float64,Числовой,0,0.0
+sunshine_duration,float64,Числовой,0,0.0
+region,object,Категориальный,0,0.0

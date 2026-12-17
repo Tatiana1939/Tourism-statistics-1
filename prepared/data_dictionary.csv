@@ -1,0 +1,13 @@
+﻿Источник,Поля,Шкала,Аналитическая роль
+MOTS,"Province, CityType",Номинальная,Территория и тип
+MOTS,"InternalAmount, ForeignerInternalAmount",Отношений,Посещения по группам
+116v,"Region, Type of establishment, Country of residence",Номинальная,Группы и ключ
+116v,"Nights spent, Arrivals, Average length of stay",Отношений,"Ночёвки, приезды, срок"
+11ix,"Регион, вид размещения, месяц, показатель",Календарная и номинальная,Ключ наблюдения
+11ix,"room_occupancy, bed_occupancy",Отношений,"Доля занятых номеров и мест, %"
+11ix,"rooms, bed_places, room_price",Отношений,Вместимость и средняя цена
+Open-Meteo,temperature_2m; rain; snowfall,Интервальная и отношений,"Температура, дождь, снегопад"
+Open-Meteo,sunshine_duration,Отношений,"Продолжительность солнечного сияния, с/день"
+Доклад,"Фрагмент, тема, сезон",Текст и номинальная,"Текст, аннотация и сезон"
+Панель,"country, region, year, month",Номинальная и календарная,Ключ таблицы
+Панель,demand_index,Отношений,Спрос относительно среднего за год

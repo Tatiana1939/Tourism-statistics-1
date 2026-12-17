@@ -1,0 +1,1681 @@
+﻿region,type,metric,period,value,status,unit
+Uusimaa,Все объекты размещения,establishments,2015-01,140.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-02,141.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-03,143.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-04,143.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-05,148.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-06,154.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-07,152.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-08,155.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-09,145.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-10,142.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-11,141.0,A,number
+Uusimaa,Все объекты размещения,establishments,2015-12,137.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-01,136.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-02,135.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-03,137.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-04,139.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-05,143.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-06,150.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-07,149.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-08,151.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-09,144.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-10,146.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-11,143.0,A,number
+Uusimaa,Все объекты размещения,establishments,2016-12,142.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-01,155.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-02,154.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-03,158.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-04,158.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-05,162.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-06,169.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-07,165.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-08,169.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-09,164.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-10,164.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-11,162.0,A,number
+Uusimaa,Все объекты размещения,establishments,2017-12,162.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-01,162.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-02,163.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-03,164.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-04,166.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-05,170.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-06,177.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-07,175.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-08,176.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-09,171.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-10,167.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-11,163.0,A,number
+Uusimaa,Все объекты размещения,establishments,2018-12,163.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-01,171.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-02,171.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-03,169.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-04,169.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-05,169.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-06,178.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-07,174.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-08,176.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-09,171.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-10,170.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-11,168.0,A,number
+Uusimaa,Все объекты размещения,establishments,2019-12,168.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-01,14737.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-02,14775.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-03,14905.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-04,14895.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-05,15039.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-06,15552.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-07,15376.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-08,15716.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-09,15051.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-10,14912.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-11,14878.0,A,number
+Uusimaa,Все объекты размещения,rooms,2015-12,14632.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-01,14208.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-02,14152.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-03,14220.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-04,14311.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-05,14601.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-06,15199.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-07,15034.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-08,15195.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-09,14575.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-10,15274.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-11,15298.0,A,number
+Uusimaa,Все объекты размещения,rooms,2016-12,15222.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-01,16428.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-02,16397.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-03,16393.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-04,16474.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-05,17033.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-06,17422.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-07,17185.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-08,17473.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-09,17193.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-10,17104.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-11,16822.0,A,number
+Uusimaa,Все объекты размещения,rooms,2017-12,16633.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-01,16349.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-02,16468.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-03,16153.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-04,16703.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-05,17161.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-06,17682.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-07,17555.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-08,17771.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-09,17474.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-10,17325.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-11,16937.0,A,number
+Uusimaa,Все объекты размещения,rooms,2018-12,16869.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-01,17291.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-02,17428.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-03,17728.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-04,17864.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-05,18364.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-06,19095.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-07,18738.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-08,18975.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-09,18598.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-10,18602.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-11,18319.0,A,number
+Uusimaa,Все объекты размещения,rooms,2019-12,18153.0,A,number
+Uusimaa,Все объекты размещения,room_occupancy,2015-01,52.08425,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-02,54.59743,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-03,57.27134,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-04,54.80588,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-05,66.08045,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-06,69.96087,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-07,68.92244,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-08,73.29886,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-09,69.11628,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-10,66.33354,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-11,64.40123,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2015-12,55.61087,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-01,57.92401,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-02,58.0436,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-03,58.63193,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-04,63.19456,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-05,68.02983,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-06,75.14989,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-07,72.1634,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-08,76.1119,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-09,73.65306,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-10,66.34218,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-11,65.68707,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2016-12,54.72724,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-01,55.55536,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-02,57.97559,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-03,62.74644,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-04,59.72819,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-05,69.90271,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-06,76.02465,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-07,69.04007,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-08,78.56106,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-09,77.07146,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-10,66.95003,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-11,71.17109,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2017-12,59.10782,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-01,60.03962,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-02,62.96095,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-03,62.64326,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-04,63.22656,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-05,70.95042,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-06,72.82267,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-07,68.62483,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-08,77.30274,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-09,74.40261,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-10,68.91996,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-11,72.1591,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2018-12,60.20096,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-01,58.7811,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-02,59.82484,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-03,59.20891,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-04,59.00151,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-05,69.65901,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-06,73.20268,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-07,71.10302,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-08,76.34193,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-09,77.03428,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-10,71.40352,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-11,71.08298,A,%
+Uusimaa,Все объекты размещения,room_occupancy,2019-12,57.76855,A,%
+Uusimaa,Все объекты размещения,room_price,2015-01,96.75532,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-02,99.20089,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-03,99.31023,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-04,96.58309,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-05,101.91621,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-06,106.77478,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-07,87.79754,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-08,101.89538,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-09,105.98747,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-10,101.5034,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-11,106.62673,A,euros
+Uusimaa,Все объекты размещения,room_price,2015-12,98.98385,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-01,99.45382,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-02,101.72842,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-03,101.59633,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-04,103.32474,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-05,109.11107,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-06,113.54723,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-07,103.98592,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-08,107.25775,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-09,112.11661,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-10,107.62516,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-11,112.87279,A,euros
+Uusimaa,Все объекты размещения,room_price,2016-12,102.411,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-01,99.18109,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-02,103.06808,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-03,106.11244,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-04,99.17667,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-05,110.32532,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-06,127.09359,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-07,91.7922,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-08,115.57324,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-09,112.41775,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-10,107.02367,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-11,114.54174,A,euros
+Uusimaa,Все объекты размещения,room_price,2017-12,105.3832,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-01,100.93662,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-02,100.6167,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-03,101.27648,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-04,102.38703,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-05,115.18228,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-06,117.93963,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-07,97.03589,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-08,110.8951,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-09,111.25398,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-10,106.62764,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-11,113.8129,A,euros
+Uusimaa,Все объекты размещения,room_price,2018-12,115.56127,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-01,103.97659,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-02,106.05641,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-03,106.23288,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-04,104.73083,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-05,120.99614,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-06,127.57694,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-07,100.46132,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-08,114.67796,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-09,133.70263,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-10,122.24012,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-11,125.74857,A,euros
+Uusimaa,Все объекты размещения,room_price,2019-12,108.78731,A,euros
+Uusimaa,Все объекты размещения,bed_places,2015-01,28621.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-02,28699.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-03,28948.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-04,28952.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-05,29365.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-06,30573.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-07,30477.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-08,30979.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-09,29705.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-10,29355.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-11,29171.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2015-12,28713.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-01,27810.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-02,27701.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-03,27488.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-04,28005.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-05,28659.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-06,29827.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-07,29627.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-08,29980.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-09,28680.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-10,30094.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-11,30144.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2016-12,30069.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-01,32338.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-02,32232.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-03,32208.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-04,32420.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-05,33499.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-06,34393.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-07,34358.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-08,34710.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-09,34000.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-10,33877.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-11,33351.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2017-12,33153.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-01,32261.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-02,32757.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-03,32203.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-04,33299.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-05,34317.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-06,35370.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-07,35135.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-08,35501.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-09,34872.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-10,34450.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-11,33838.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2018-12,33802.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-01,34407.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-02,34881.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-03,35378.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-04,35525.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-05,36418.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-06,37964.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-07,37639.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-08,37814.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-09,37070.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-10,37029.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-11,36592.0,A,number
+Uusimaa,Все объекты размещения,bed_places,2019-12,36297.0,A,number
+Uusimaa,Все объекты размещения,bed_occupancy,2015-01,40.25256,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-02,41.5178,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-03,40.93417,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-04,41.37769,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-05,50.19084,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-06,56.23858,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-07,66.89119,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-08,61.84748,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-09,49.98919,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-10,50.31806,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-11,45.87483,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2015-12,44.17275,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-01,43.79921,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-02,42.80852,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-03,44.69208,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-04,46.27589,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-05,51.35159,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-06,59.5059,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-07,67.4114,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-08,63.36349,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-09,53.82444,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-10,49.90632,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-11,45.81302,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2016-12,43.78677,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-01,42.13492,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-02,44.60192,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-03,45.69055,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-04,46.01849,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-05,52.86253,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-06,58.52079,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-07,64.42617,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-08,64.2914,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-09,56.42922,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-10,50.23358,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-11,50.64476,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2017-12,48.50777,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-01,44.85872,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-02,46.95688,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-03,46.44284,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-04,46.13751,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-05,52.71115,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-06,57.30454,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-07,62.94839,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-08,63.34734,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-09,53.36493,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-10,50.48979,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-11,50.56704,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2018-12,48.16936,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-01,43.39313,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-02,45.55407,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-03,43.23346,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-04,45.29951,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-05,52.06373,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-06,58.51076,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-07,66.71299,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-08,63.73613,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-09,54.70833,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-10,52.4468,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-11,50.78349,A,%
+Uusimaa,Все объекты размещения,bed_occupancy,2019-12,46.61187,A,%
+Uusimaa,Все объекты размещения,night_price,2015-01,64.56481,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-02,67.30117,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-03,71.65569,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-04,66.12777,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-05,68.82789,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-06,66.15158,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-07,43.83964,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-08,59.6766,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-09,73.81706,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-10,67.4809,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-11,75.76835,A,euros
+Uusimaa,Все объекты размещения,night_price,2015-12,62.92753,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-01,66.71437,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-02,69.91369,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-03,68.23373,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-04,71.6234,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-05,72.95701,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-06,71.31217,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-07,54.09183,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-08,63.74572,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-09,77.2879,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-10,72.25349,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-11,81.72685,A,euros
+Uusimaa,Все объекты размещения,night_price,2016-12,64.32291,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-01,66.03982,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-02,67.79015,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-03,73.76415,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-04,64.98355,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-05,73.50641,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-06,81.28167,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-07,46.7428,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-08,69.70171,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-09,76.14046,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-10,71.48948,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-11,80.6308,A,euros
+Uusimaa,Все объекты размещения,night_price,2017-12,63.87863,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-01,67.85773,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-02,67.10844,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-03,67.91651,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-04,69.67081,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-05,76.50026,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-06,73.55367,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-07,51.17907,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-08,66.25866,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-09,76.97621,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-10,72.5671,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-11,80.36901,A,euros
+Uusimaa,Все объекты размещения,night_price,2018-12,71.14105,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-01,69.69022,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-02,68.36097,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-03,72.04575,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-04,67.64593,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-05,80.0973,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-06,78.03744,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-07,51.35258,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-08,67.05708,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-09,92.79618,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-10,82.45884,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-11,87.10383,A,euros
+Uusimaa,Все объекты размещения,night_price,2019-12,66.10851,A,euros
+Uusimaa,Гостиницы,establishments,2015-01,113.0,A,number
+Uusimaa,Гостиницы,establishments,2015-02,114.0,A,number
+Uusimaa,Гостиницы,establishments,2015-03,115.0,A,number
+Uusimaa,Гостиницы,establishments,2015-04,115.0,A,number
+Uusimaa,Гостиницы,establishments,2015-05,115.0,A,number
+Uusimaa,Гостиницы,establishments,2015-06,114.0,A,number
+Uusimaa,Гостиницы,establishments,2015-07,113.0,A,number
+Uusimaa,Гостиницы,establishments,2015-08,116.0,A,number
+Uusimaa,Гостиницы,establishments,2015-09,115.0,A,number
+Uusimaa,Гостиницы,establishments,2015-10,114.0,A,number
+Uusimaa,Гостиницы,establishments,2015-11,114.0,A,number
+Uusimaa,Гостиницы,establishments,2015-12,112.0,A,number
+Uusimaa,Гостиницы,establishments,2016-01,110.0,A,number
+Uusimaa,Гостиницы,establishments,2016-02,109.0,A,number
+Uusimaa,Гостиницы,establishments,2016-03,110.0,A,number
+Uusimaa,Гостиницы,establishments,2016-04,112.0,A,number
+Uusimaa,Гостиницы,establishments,2016-05,113.0,A,number
+Uusimaa,Гостиницы,establishments,2016-06,115.0,A,number
+Uusimaa,Гостиницы,establishments,2016-07,114.0,A,number
+Uusimaa,Гостиницы,establishments,2016-08,116.0,A,number
+Uusimaa,Гостиницы,establishments,2016-09,116.0,A,number
+Uusimaa,Гостиницы,establishments,2016-10,118.0,A,number
+Uusimaa,Гостиницы,establishments,2016-11,117.0,A,number
+Uusimaa,Гостиницы,establishments,2016-12,117.0,A,number
+Uusimaa,Гостиницы,establishments,2017-01,123.0,A,number
+Uusimaa,Гостиницы,establishments,2017-02,122.0,A,number
+Uusimaa,Гостиницы,establishments,2017-03,124.0,A,number
+Uusimaa,Гостиницы,establishments,2017-04,124.0,A,number
+Uusimaa,Гостиницы,establishments,2017-05,126.0,A,number
+Uusimaa,Гостиницы,establishments,2017-06,126.0,A,number
+Uusimaa,Гостиницы,establishments,2017-07,122.0,A,number
+Uusimaa,Гостиницы,establishments,2017-08,125.0,A,number
+Uusimaa,Гостиницы,establishments,2017-09,126.0,A,number
+Uusimaa,Гостиницы,establishments,2017-10,127.0,A,number
+Uusimaa,Гостиницы,establishments,2017-11,127.0,A,number
+Uusimaa,Гостиницы,establishments,2017-12,127.0,A,number
+Uusimaa,Гостиницы,establishments,2018-01,126.0,A,number
+Uusimaa,Гостиницы,establishments,2018-02,126.0,A,number
+Uusimaa,Гостиницы,establishments,2018-03,127.0,A,number
+Uusimaa,Гостиницы,establishments,2018-04,128.0,A,number
+Uusimaa,Гостиницы,establishments,2018-05,129.0,A,number
+Uusimaa,Гостиницы,establishments,2018-06,131.0,A,number
+Uusimaa,Гостиницы,establishments,2018-07,129.0,A,number
+Uusimaa,Гостиницы,establishments,2018-08,130.0,A,number
+Uusimaa,Гостиницы,establishments,2018-09,129.0,A,number
+Uusimaa,Гостиницы,establishments,2018-10,129.0,A,number
+Uusimaa,Гостиницы,establishments,2018-11,128.0,A,number
+Uusimaa,Гостиницы,establishments,2018-12,128.0,A,number
+Uusimaa,Гостиницы,establishments,2019-01,132.0,A,number
+Uusimaa,Гостиницы,establishments,2019-02,132.0,A,number
+Uusimaa,Гостиницы,establishments,2019-03,130.0,A,number
+Uusimaa,Гостиницы,establishments,2019-04,131.0,A,number
+Uusimaa,Гостиницы,establishments,2019-05,131.0,A,number
+Uusimaa,Гостиницы,establishments,2019-06,133.0,A,number
+Uusimaa,Гостиницы,establishments,2019-07,130.0,A,number
+Uusimaa,Гостиницы,establishments,2019-08,132.0,A,number
+Uusimaa,Гостиницы,establishments,2019-09,132.0,A,number
+Uusimaa,Гостиницы,establishments,2019-10,132.0,A,number
+Uusimaa,Гостиницы,establishments,2019-11,131.0,A,number
+Uusimaa,Гостиницы,establishments,2019-12,131.0,A,number
+Uusimaa,Гостиницы,rooms,2015-01,14235.0,A,number
+Uusimaa,Гостиницы,rooms,2015-02,14274.0,A,number
+Uusimaa,Гостиницы,rooms,2015-03,14400.0,A,number
+Uusimaa,Гостиницы,rooms,2015-04,14377.0,A,number
+Uusimaa,Гостиницы,rooms,2015-05,14434.0,A,number
+Uusimaa,Гостиницы,rooms,2015-06,14760.0,A,number
+Uusimaa,Гостиницы,rooms,2015-07,14553.0,A,number
+Uusimaa,Гостиницы,rooms,2015-08,14918.0,A,number
+Uusimaa,Гостиницы,rooms,2015-09,14586.0,A,number
+Uusimaa,Гостиницы,rooms,2015-10,14505.0,A,number
+Uusimaa,Гостиницы,rooms,2015-11,14500.0,A,number
+Uusimaa,Гостиницы,rooms,2015-12,14297.0,A,number
+Uusimaa,Гостиницы,rooms,2016-01,13843.0,A,number
+Uusimaa,Гостиницы,rooms,2016-02,13787.0,A,number
+Uusimaa,Гостиницы,rooms,2016-03,13838.0,A,number
+Uusimaa,Гостиницы,rooms,2016-04,13925.0,A,number
+Uusimaa,Гостиницы,rooms,2016-05,14155.0,A,number
+Uusimaa,Гостиницы,rooms,2016-06,14608.0,A,number
+Uusimaa,Гостиницы,rooms,2016-07,14451.0,A,number
+Uusimaa,Гостиницы,rooms,2016-08,14611.0,A,number
+Uusimaa,Гостиницы,rooms,2016-09,14174.0,A,number
+Uusimaa,Гостиницы,rooms,2016-10,14886.0,A,number
+Uusimaa,Гостиницы,rooms,2016-11,14936.0,A,number
+Uusimaa,Гостиницы,rooms,2016-12,14882.0,A,number
+Uusimaa,Гостиницы,rooms,2017-01,15464.0,A,number
+Uusimaa,Гостиницы,rooms,2017-02,15418.0,A,number
+Uusimaa,Гостиницы,rooms,2017-03,15388.0,A,number
+Uusimaa,Гостиницы,rooms,2017-04,15401.0,A,number
+Uusimaa,Гостиницы,rooms,2017-05,15662.0,A,number
+Uusimaa,Гостиницы,rooms,2017-06,15890.0,A,number
+Uusimaa,Гостиницы,rooms,2017-07,15646.0,A,number
+Uusimaa,Гостиницы,rooms,2017-08,15900.0,A,number
+Uusimaa,Гостиницы,rooms,2017-09,15711.0,A,number
+Uusimaa,Гостиницы,rooms,2017-10,15655.0,A,number
+Uusimaa,Гостиницы,rooms,2017-11,15688.0,A,number
+Uusimaa,Гостиницы,rooms,2017-12,15512.0,A,number
+Uusimaa,Гостиницы,rooms,2018-01,15169.0,A,number
+Uusimaa,Гостиницы,rooms,2018-02,15307.0,A,number
+Uusimaa,Гостиницы,rooms,2018-03,15018.0,A,number
+Uusimaa,Гостиницы,rooms,2018-04,15242.0,A,number
+Uusimaa,Гостиницы,rooms,2018-05,15615.0,A,number
+Uusimaa,Гостиницы,rooms,2018-06,16037.0,A,number
+Uusimaa,Гостиницы,rooms,2018-07,15915.0,A,number
+Uusimaa,Гостиницы,rooms,2018-08,16074.0,A,number
+Uusimaa,Гостиницы,rooms,2018-09,15843.0,A,number
+Uusimaa,Гостиницы,rooms,2018-10,15839.0,A,number
+Uusimaa,Гостиницы,rooms,2018-11,15789.0,A,number
+Uusimaa,Гостиницы,rooms,2018-12,15712.0,A,number
+Uusimaa,Гостиницы,rooms,2019-01,15812.0,A,number
+Uusimaa,Гостиницы,rooms,2019-02,15947.0,A,number
+Uusimaa,Гостиницы,rooms,2019-03,16268.0,A,number
+Uusimaa,Гостиницы,rooms,2019-04,16414.0,A,number
+Uusimaa,Гостиницы,rooms,2019-05,16612.0,A,number
+Uusimaa,Гостиницы,rooms,2019-06,17202.0,A,number
+Uusimaa,Гостиницы,rooms,2019-07,16981.0,A,number
+Uusimaa,Гостиницы,rooms,2019-08,17244.0,A,number
+Uusimaa,Гостиницы,rooms,2019-09,16997.0,A,number
+Uusimaa,Гостиницы,rooms,2019-10,16995.0,A,number
+Uusimaa,Гостиницы,rooms,2019-11,16982.0,A,number
+Uusimaa,Гостиницы,rooms,2019-12,16848.0,A,number
+Uusimaa,Гостиницы,room_occupancy,2015-01,53.26029,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-02,55.82719,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-03,57.76161,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-04,55.3163,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-05,66.59605,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-06,71.97487,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-07,70.11216,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-08,74.9236,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-09,70.26495,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-10,67.40562,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-11,65.39069,A,%
+Uusimaa,Гостиницы,room_occupancy,2015-12,56.25994,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-01,58.85887,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-02,58.99717,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-03,59.5896,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-04,64.28654,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-05,69.28212,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-06,76.65082,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-07,73.10543,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-08,77.56116,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-09,74.7903,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-10,67.33598,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-11,66.62337,A,%
+Uusimaa,Гостиницы,room_occupancy,2016-12,55.34575,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-01,56.50002,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-02,58.79667,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-03,64.06034,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-04,60.83023,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-05,71.91369,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-06,78.03293,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-07,70.31541,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-08,79.60886,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-09,77.59256,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-10,68.71842,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-11,72.11386,A,%
+Uusimaa,Гостиницы,room_occupancy,2017-12,59.9481,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-01,61.14132,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-02,63.58636,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-03,63.15099,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-04,64.36706,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-05,73.04039,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-06,74.85883,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-07,69.30597,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-08,78.35587,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-09,74.87011,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-10,70.36166,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-11,73.03032,A,%
+Uusimaa,Гостиницы,room_occupancy,2018-12,60.9765,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-01,60.65502,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-02,61.34646,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-03,60.05935,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-04,59.83265,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-05,71.35131,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-06,75.64157,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-07,72.57288,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-08,77.09244,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-09,77.08478,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-10,72.43453,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-11,71.07183,A,%
+Uusimaa,Гостиницы,room_occupancy,2019-12,57.68628,A,%
+Uusimaa,Гостиницы,room_price,2015-01,96.88895,A,euros
+Uusimaa,Гостиницы,room_price,2015-02,99.32174,A,euros
+Uusimaa,Гостиницы,room_price,2015-03,100.40443,A,euros
+Uusimaa,Гостиницы,room_price,2015-04,97.24438,A,euros
+Uusimaa,Гостиницы,room_price,2015-05,101.88885,A,euros
+Uusimaa,Гостиницы,room_price,2015-06,106.93163,A,euros
+Uusimaa,Гостиницы,room_price,2015-07,88.44335,A,euros
+Uusimaa,Гостиницы,room_price,2015-08,101.88418,A,euros
+Uusimaa,Гостиницы,room_price,2015-09,106.11117,A,euros
+Uusimaa,Гостиницы,room_price,2015-10,101.48212,A,euros
+Uusimaa,Гостиницы,room_price,2015-11,106.7238,A,euros
+Uusimaa,Гостиницы,room_price,2015-12,98.99833,A,euros
+Uusimaa,Гостиницы,room_price,2016-01,99.60134,A,euros
+Uusimaa,Гостиницы,room_price,2016-02,101.94093,A,euros
+Uusimaa,Гостиницы,room_price,2016-03,101.84613,A,euros
+Uusimaa,Гостиницы,room_price,2016-04,103.52775,A,euros
+Uusimaa,Гостиницы,room_price,2016-05,109.29677,A,euros
+Uusimaa,Гостиницы,room_price,2016-06,113.70599,A,euros
+Uusimaa,Гостиницы,room_price,2016-07,104.09,A,euros
+Uusimaa,Гостиницы,room_price,2016-08,107.60435,A,euros
+Uusimaa,Гостиницы,room_price,2016-09,112.43525,A,euros
+Uusimaa,Гостиницы,room_price,2016-10,107.73095,A,euros
+Uusimaa,Гостиницы,room_price,2016-11,112.99926,A,euros
+Uusimaa,Гостиницы,room_price,2016-12,102.46869,A,euros
+Uusimaa,Гостиницы,room_price,2017-01,101.69719,A,euros
+Uusimaa,Гостиницы,room_price,2017-02,105.88009,A,euros
+Uusimaa,Гостиницы,room_price,2017-03,108.68124,A,euros
+Uusimaa,Гостиницы,room_price,2017-04,101.57173,A,euros
+Uusimaa,Гостиницы,room_price,2017-05,113.83883,A,euros
+Uusimaa,Гостиницы,room_price,2017-06,131.69293,A,euros
+Uusimaa,Гостиницы,room_price,2017-07,94.51607,A,euros
+Uusimaa,Гостиницы,room_price,2017-08,119.49101,A,euros
+Uusimaa,Гостиницы,room_price,2017-09,117.19897,A,euros
+Uusimaa,Гостиницы,room_price,2017-10,110.94101,A,euros
+Uusimaa,Гостиницы,room_price,2017-11,118.52809,A,euros
+Uusimaa,Гостиницы,room_price,2017-12,108.95335,A,euros
+Uusimaa,Гостиницы,room_price,2018-01,104.25946,A,euros
+Uusimaa,Гостиницы,room_price,2018-02,104.51956,A,euros
+Uusimaa,Гостиницы,room_price,2018-03,105.08879,A,euros
+Uusimaa,Гостиницы,room_price,2018-04,106.8352,A,euros
+Uusimaa,Гостиницы,room_price,2018-05,119.33747,A,euros
+Uusimaa,Гостиницы,room_price,2018-06,122.03293,A,euros
+Uusimaa,Гостиницы,room_price,2018-07,101.19939,A,euros
+Uusimaa,Гостиницы,room_price,2018-08,116.02021,A,euros
+Uusimaa,Гостиницы,room_price,2018-09,117.90721,A,euros
+Uusimaa,Гостиницы,room_price,2018-10,110.50381,A,euros
+Uusimaa,Гостиницы,room_price,2018-11,117.49519,A,euros
+Uusimaa,Гостиницы,room_price,2018-12,119.5833,A,euros
+Uusimaa,Гостиницы,room_price,2019-01,107.3218,A,euros
+Uusimaa,Гостиницы,room_price,2019-02,109.90819,A,euros
+Uusimaa,Гостиницы,room_price,2019-03,110.94425,A,euros
+Uusimaa,Гостиницы,room_price,2019-04,108.99372,A,euros
+Uusimaa,Гостиницы,room_price,2019-05,125.65551,A,euros
+Uusimaa,Гостиницы,room_price,2019-06,132.52939,A,euros
+Uusimaa,Гостиницы,room_price,2019-07,103.78119,A,euros
+Uusimaa,Гостиницы,room_price,2019-08,118.98422,A,euros
+Uusimaa,Гостиницы,room_price,2019-09,139.64487,A,euros
+Uusimaa,Гостиницы,room_price,2019-10,128.08512,A,euros
+Uusimaa,Гостиницы,room_price,2019-11,131.98409,A,euros
+Uusimaa,Гостиницы,room_price,2019-12,114.5451,A,euros
+Uusimaa,Гостиницы,bed_places,2015-01,27023.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-02,27101.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-03,27331.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-04,27277.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-05,27505.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-06,28179.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-07,28001.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-08,28590.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-09,27970.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-10,27902.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-11,27817.0,A,number
+Uusimaa,Гостиницы,bed_places,2015-12,27512.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-01,26544.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-02,26430.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-03,26149.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-04,26639.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-05,27101.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-06,27927.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-07,27731.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-08,28098.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-09,27233.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-10,28736.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-11,28877.0,A,number
+Uusimaa,Гостиницы,bed_places,2016-12,28828.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-01,29845.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-02,29716.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-03,29629.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-04,29684.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-05,30259.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-06,30723.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-07,30651.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-08,30944.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-09,30541.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-10,30494.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-11,30587.0,A,number
+Uusimaa,Гостиницы,bed_places,2017-12,30398.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-01,29342.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-02,29876.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-03,29353.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-04,29850.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-05,30568.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-06,31433.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-07,31209.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-08,31507.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-09,31053.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-10,31012.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-11,30941.0,A,number
+Uusimaa,Гостиницы,bed_places,2018-12,30886.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-01,30891.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-02,31369.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-03,31860.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-04,32092.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-05,32464.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-06,33616.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-07,33433.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-08,33658.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-09,33251.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-10,33232.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-11,33242.0,A,number
+Uusimaa,Гостиницы,bed_places,2019-12,33011.0,A,number
+Uusimaa,Гостиницы,bed_occupancy,2015-01,41.49848,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-02,42.83188,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-03,41.7415,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-04,41.91246,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-05,50.5776,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-06,58.30145,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-07,69.01407,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-08,63.73819,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-09,51.11706,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-10,51.76926,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-11,47.06772,A,%
+Uusimaa,Гостиницы,bed_occupancy,2015-12,45.30149,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-01,45.03078,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-02,44.09703,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-03,46.14423,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-04,47.76858,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-05,53.06012,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-06,61.57336,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-07,69.28167,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-08,65.66261,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-09,55.49878,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-10,51.43101,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-11,46.98765,A,%
+Uusimaa,Гостиницы,bed_occupancy,2016-12,44.94096,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-01,43.36204,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-02,45.79347,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-03,46.94138,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-04,47.04952,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-05,54.5035,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-06,60.14966,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-07,66.49712,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-08,65.71776,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-09,57.0847,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-10,51.7055,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-11,51.21866,A,%
+Uusimaa,Гостиницы,bed_occupancy,2017-12,49.57858,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-01,45.98109,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-02,47.80081,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-03,47.10154,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-04,47.28577,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-05,54.51448,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-06,59.05039,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-07,64.55343,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-08,64.96106,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-09,54.21484,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-10,51.67087,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-11,51.33863,A,%
+Uusimaa,Гостиницы,bed_occupancy,2018-12,49.32933,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-01,44.8645,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-02,46.87159,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-03,44.06078,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-04,46.18381,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-05,53.19153,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-06,60.23537,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-07,68.7987,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-08,64.81064,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-09,54.81075,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-10,53.42934,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-11,51.16865,A,%
+Uusimaa,Гостиницы,bed_occupancy,2019-12,47.31989,A,%
+Uusimaa,Гостиницы,night_price,2015-01,65.4614,A,euros
+Uusimaa,Гостиницы,night_price,2015-02,68.16583,A,euros
+Uusimaa,Гостиницы,night_price,2015-03,73.19595,A,euros
+Uusimaa,Гостиницы,night_price,2015-04,67.67936,A,euros
+Uusimaa,Гостиницы,night_price,2015-05,70.41535,A,euros
+Uusimaa,Гостиницы,night_price,2015-06,69.13027,A,euros
+Uusimaa,Гостиницы,night_price,2015-07,46.60033,A,euros
+Uusimaa,Гостиницы,night_price,2015-08,62.48565,A,euros
+Uusimaa,Гостиницы,night_price,2015-09,76.10152,A,euros
+Uusimaa,Гостиницы,night_price,2015-10,68.67877,A,euros
+Uusimaa,Гостиницы,night_price,2015-11,77.26309,A,euros
+Uusimaa,Гостиницы,night_price,2015-12,63.82491,A,euros
+Uusimaa,Гостиницы,night_price,2016-01,67.88933,A,euros
+Uusimaa,Гостиницы,night_price,2016-02,71.16045,A,euros
+Uusimaa,Гостиницы,night_price,2016-03,69.47038,A,euros
+Uusimaa,Гостиницы,night_price,2016-04,72.88791,A,euros
+Uusimaa,Гостиницы,night_price,2016-05,74.57077,A,euros
+Uusimaa,Гостиницы,night_price,2016-06,74.0577,A,euros
+Uusimaa,Гостиницы,night_price,2016-07,57.16192,A,euros
+Uusimaa,Гостиницы,night_price,2016-08,66.05216,A,euros
+Uusimaa,Гостиницы,night_price,2016-09,78.91629,A,euros
+Uusimaa,Гостиницы,night_price,2016-10,73.30109,A,euros
+Uusimaa,Гостиницы,night_price,2016-11,82.90019,A,euros
+Uusimaa,Гостиницы,night_price,2016-12,65.11221,A,euros
+Uusimaa,Гостиницы,night_price,2017-01,68.70673,A,euros
+Uusimaa,Гостиницы,night_price,2017-02,70.60171,A,euros
+Uusimaa,Гостиницы,night_price,2017-03,77.0523,A,euros
+Uusimaa,Гостиницы,night_price,2017-04,68.10101,A,euros
+Uusimaa,Гостиницы,night_price,2017-05,77.77199,A,euros
+Uusimaa,Гостиницы,night_price,2017-06,88.3014,A,euros
+Uusimaa,Гостиницы,night_price,2017-07,50.32065,A,euros
+Uusimaa,Гостиницы,night_price,2017-08,74.32242,A,euros
+Uusimaa,Гостиницы,night_price,2017-09,81.16926,A,euros
+Uusimaa,Гостиницы,night_price,2017-10,75.69459,A,euros
+Uusimaa,Гостиницы,night_price,2017-11,85.60631,A,euros
+Uusimaa,Гостиницы,night_price,2017-12,67.19198,A,euros
+Uusimaa,Гостиницы,night_price,2018-01,71.54654,A,euros
+Uusimaa,Гостиницы,night_price,2018-02,71.06191,A,euros
+Uusimaa,Гостиницы,night_price,2018-03,72.02032,A,euros
+Uusimaa,Гостиницы,night_price,2018-04,74.1955,A,euros
+Uusimaa,Гостиницы,night_price,2018-05,81.81741,A,euros
+Uusimaa,Гостиницы,night_price,2018-06,78.99735,A,euros
+Uusimaa,Гостиницы,night_price,2018-07,55.32998,A,euros
+Uusimaa,Гостиницы,night_price,2018-08,71.47267,A,euros
+Uusimaa,Гостиницы,night_price,2018-09,83.18573,A,euros
+Uusimaa,Гостиницы,night_price,2018-10,76.90263,A,euros
+Uusimaa,Гостиницы,night_price,2018-11,84.90088,A,euros
+Uusimaa,Гостиницы,night_price,2018-12,74.94545,A,euros
+Uusimaa,Гостиницы,night_price,2019-01,74.09342,A,euros
+Uusimaa,Гостиницы,night_price,2019-02,72.98937,A,euros
+Uusimaa,Гостиницы,night_price,2019-03,77.08426,A,euros
+Uusimaa,Гостиницы,night_price,2019-04,72.11587,A,euros
+Uusimaa,Гостиницы,night_price,2019-05,86.0379,A,euros
+Uusimaa,Гостиницы,night_price,2019-06,84.82739,A,euros
+Uusimaa,Гостиницы,night_price,2019-07,55.45858,A,euros
+Uusimaa,Гостиницы,night_price,2019-08,72.38952,A,euros
+Uusimaa,Гостиницы,night_price,2019-09,100.34197,A,euros
+Uusimaa,Гостиницы,night_price,2019-10,88.62966,A,euros
+Uusimaa,Гостиницы,night_price,2019-11,93.53958,A,euros
+Uusimaa,Гостиницы,night_price,2019-12,70.54502,A,euros
+Lapland,Все объекты размещения,establishments,2015-01,161.0,A,number
+Lapland,Все объекты размещения,establishments,2015-02,165.0,A,number
+Lapland,Все объекты размещения,establishments,2015-03,170.0,A,number
+Lapland,Все объекты размещения,establishments,2015-04,172.0,A,number
+Lapland,Все объекты размещения,establishments,2015-05,149.0,A,number
+Lapland,Все объекты размещения,establishments,2015-06,194.0,A,number
+Lapland,Все объекты размещения,establishments,2015-07,198.0,A,number
+Lapland,Все объекты размещения,establishments,2015-08,204.0,A,number
+Lapland,Все объекты размещения,establishments,2015-09,187.0,A,number
+Lapland,Все объекты размещения,establishments,2015-10,151.0,A,number
+Lapland,Все объекты размещения,establishments,2015-11,155.0,A,number
+Lapland,Все объекты размещения,establishments,2015-12,164.0,A,number
+Lapland,Все объекты размещения,establishments,2016-01,163.0,A,number
+Lapland,Все объекты размещения,establishments,2016-02,167.0,A,number
+Lapland,Все объекты размещения,establishments,2016-03,173.0,A,number
+Lapland,Все объекты размещения,establishments,2016-04,174.0,A,number
+Lapland,Все объекты размещения,establishments,2016-05,146.0,A,number
+Lapland,Все объекты размещения,establishments,2016-06,187.0,A,number
+Lapland,Все объекты размещения,establishments,2016-07,196.0,A,number
+Lapland,Все объекты размещения,establishments,2016-08,198.0,A,number
+Lapland,Все объекты размещения,establishments,2016-09,185.0,A,number
+Lapland,Все объекты размещения,establishments,2016-10,147.0,A,number
+Lapland,Все объекты размещения,establishments,2016-11,155.0,A,number
+Lapland,Все объекты размещения,establishments,2016-12,167.0,A,number
+Lapland,Все объекты размещения,establishments,2017-01,168.0,A,number
+Lapland,Все объекты размещения,establishments,2017-02,169.0,A,number
+Lapland,Все объекты размещения,establishments,2017-03,177.0,A,number
+Lapland,Все объекты размещения,establishments,2017-04,176.0,A,number
+Lapland,Все объекты размещения,establishments,2017-05,146.0,A,number
+Lapland,Все объекты размещения,establishments,2017-06,194.0,A,number
+Lapland,Все объекты размещения,establishments,2017-07,194.0,A,number
+Lapland,Все объекты размещения,establishments,2017-08,196.0,A,number
+Lapland,Все объекты размещения,establishments,2017-09,187.0,A,number
+Lapland,Все объекты размещения,establishments,2017-10,152.0,A,number
+Lapland,Все объекты размещения,establishments,2017-11,163.0,A,number
+Lapland,Все объекты размещения,establishments,2017-12,179.0,A,number
+Lapland,Все объекты размещения,establishments,2018-01,175.0,A,number
+Lapland,Все объекты размещения,establishments,2018-02,177.0,A,number
+Lapland,Все объекты размещения,establishments,2018-03,183.0,A,number
+Lapland,Все объекты размещения,establishments,2018-04,178.0,A,number
+Lapland,Все объекты размещения,establishments,2018-05,146.0,A,number
+Lapland,Все объекты размещения,establishments,2018-06,197.0,A,number
+Lapland,Все объекты размещения,establishments,2018-07,203.0,A,number
+Lapland,Все объекты размещения,establishments,2018-08,201.0,A,number
+Lapland,Все объекты размещения,establishments,2018-09,194.0,A,number
+Lapland,Все объекты размещения,establishments,2018-10,158.0,A,number
+Lapland,Все объекты размещения,establishments,2018-11,168.0,A,number
+Lapland,Все объекты размещения,establishments,2018-12,182.0,A,number
+Lapland,Все объекты размещения,establishments,2019-01,184.0,A,number
+Lapland,Все объекты размещения,establishments,2019-02,186.0,A,number
+Lapland,Все объекты размещения,establishments,2019-03,193.0,A,number
+Lapland,Все объекты размещения,establishments,2019-04,187.0,A,number
+Lapland,Все объекты размещения,establishments,2019-05,153.0,A,number
+Lapland,Все объекты размещения,establishments,2019-06,196.0,A,number
+Lapland,Все объекты размещения,establishments,2019-07,203.0,A,number
+Lapland,Все объекты размещения,establishments,2019-08,203.0,A,number
+Lapland,Все объекты размещения,establishments,2019-09,199.0,A,number
+Lapland,Все объекты размещения,establishments,2019-10,166.0,A,number
+Lapland,Все объекты размещения,establishments,2019-11,175.0,A,number
+Lapland,Все объекты размещения,establishments,2019-12,191.0,A,number
+Lapland,Все объекты размещения,rooms,2015-01,7664.0,A,number
+Lapland,Все объекты размещения,rooms,2015-02,7876.0,A,number
+Lapland,Все объекты размещения,rooms,2015-03,8027.0,A,number
+Lapland,Все объекты размещения,rooms,2015-04,7995.0,A,number
+Lapland,Все объекты размещения,rooms,2015-05,6946.0,A,number
+Lapland,Все объекты размещения,rooms,2015-06,7895.0,A,number
+Lapland,Все объекты размещения,rooms,2015-07,8151.0,A,number
+Lapland,Все объекты размещения,rooms,2015-08,8350.0,A,number
+Lapland,Все объекты размещения,rooms,2015-09,8367.0,A,number
+Lapland,Все объекты размещения,rooms,2015-10,6997.0,A,number
+Lapland,Все объекты размещения,rooms,2015-11,7593.0,A,number
+Lapland,Все объекты размещения,rooms,2015-12,8002.0,A,number
+Lapland,Все объекты размещения,rooms,2016-01,8096.0,A,number
+Lapland,Все объекты размещения,rooms,2016-02,8266.0,A,number
+Lapland,Все объекты размещения,rooms,2016-03,8425.0,A,number
+Lapland,Все объекты размещения,rooms,2016-04,8254.0,A,number
+Lapland,Все объекты размещения,rooms,2016-05,6535.0,A,number
+Lapland,Все объекты размещения,rooms,2016-06,7726.0,A,number
+Lapland,Все объекты размещения,rooms,2016-07,8240.0,A,number
+Lapland,Все объекты размещения,rooms,2016-08,8299.0,A,number
+Lapland,Все объекты размещения,rooms,2016-09,8426.0,A,number
+Lapland,Все объекты размещения,rooms,2016-10,7100.0,A,number
+Lapland,Все объекты размещения,rooms,2016-11,7931.0,A,number
+Lapland,Все объекты размещения,rooms,2016-12,8352.0,A,number
+Lapland,Все объекты размещения,rooms,2017-01,8476.0,A,number
+Lapland,Все объекты размещения,rooms,2017-02,8532.0,A,number
+Lapland,Все объекты размещения,rooms,2017-03,8797.0,A,number
+Lapland,Все объекты размещения,rooms,2017-04,8409.0,A,number
+Lapland,Все объекты размещения,rooms,2017-05,6536.0,A,number
+Lapland,Все объекты размещения,rooms,2017-06,7970.0,A,number
+Lapland,Все объекты размещения,rooms,2017-07,7987.0,A,number
+Lapland,Все объекты размещения,rooms,2017-08,8282.0,A,number
+Lapland,Все объекты размещения,rooms,2017-09,8443.0,A,number
+Lapland,Все объекты размещения,rooms,2017-10,7656.0,A,number
+Lapland,Все объекты размещения,rooms,2017-11,8217.0,A,number
+Lapland,Все объекты размещения,rooms,2017-12,9050.0,A,number
+Lapland,Все объекты размещения,rooms,2018-01,8976.0,A,number
+Lapland,Все объекты размещения,rooms,2018-02,9010.0,A,number
+Lapland,Все объекты размещения,rooms,2018-03,9173.0,A,number
+Lapland,Все объекты размещения,rooms,2018-04,8849.0,A,number
+Lapland,Все объекты размещения,rooms,2018-05,6921.0,A,number
+Lapland,Все объекты размещения,rooms,2018-06,8545.0,A,number
+Lapland,Все объекты размещения,rooms,2018-07,8720.0,A,number
+Lapland,Все объекты размещения,rooms,2018-08,8834.0,A,number
+Lapland,Все объекты размещения,rooms,2018-09,9054.0,A,number
+Lapland,Все объекты размещения,rooms,2018-10,7549.0,A,number
+Lapland,Все объекты размещения,rooms,2018-11,8774.0,A,number
+Lapland,Все объекты размещения,rooms,2018-12,9417.0,A,number
+Lapland,Все объекты размещения,rooms,2019-01,9323.0,A,number
+Lapland,Все объекты размещения,rooms,2019-02,9400.0,A,number
+Lapland,Все объекты размещения,rooms,2019-03,9608.0,A,number
+Lapland,Все объекты размещения,rooms,2019-04,9248.0,A,number
+Lapland,Все объекты размещения,rooms,2019-05,7672.0,A,number
+Lapland,Все объекты размещения,rooms,2019-06,8656.0,A,number
+Lapland,Все объекты размещения,rooms,2019-07,9012.0,A,number
+Lapland,Все объекты размещения,rooms,2019-08,9065.0,A,number
+Lapland,Все объекты размещения,rooms,2019-09,9429.0,A,number
+Lapland,Все объекты размещения,rooms,2019-10,8217.0,A,number
+Lapland,Все объекты размещения,rooms,2019-11,8836.0,A,number
+Lapland,Все объекты размещения,rooms,2019-12,9704.0,A,number
+Lapland,Все объекты размещения,room_occupancy,2015-01,43.86931,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-02,57.77502,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-03,60.63569,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-04,39.83888,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-05,20.04555,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-06,31.23972,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-07,36.17749,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-08,32.6149,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-09,41.24922,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-10,22.64917,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-11,30.79416,A,%
+Lapland,Все объекты размещения,room_occupancy,2015-12,58.75902,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-01,47.87398,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-02,62.53499,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-03,64.59738,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-04,41.63211,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-05,18.64807,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-06,30.09044,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-07,39.00193,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-08,35.72233,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-09,41.9837,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-10,22.6724,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-11,34.86957,A,%
+Lapland,Все объекты размещения,room_occupancy,2016-12,64.23617,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-01,58.41809,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-02,68.19741,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-03,65.7424,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-04,44.39856,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-05,20.51281,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-06,31.89125,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-07,41.5173,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-08,37.86022,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-09,42.28622,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-10,23.39744,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-11,37.39684,A,%
+Lapland,Все объекты размещения,room_occupancy,2017-12,66.66519,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-01,56.67449,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-02,69.73874,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-03,66.67023,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-04,42.89494,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-05,16.88893,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-06,30.28776,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-07,36.93537,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-08,33.30625,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-09,39.97528,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-10,25.22062,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-11,36.10033,A,%
+Lapland,Все объекты размещения,room_occupancy,2018-12,67.38387,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-01,57.11811,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-02,69.43771,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-03,65.0904,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-04,40.62593,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-05,25.90128,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-06,32.01046,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-07,37.00735,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-08,34.7749,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-09,38.50258,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-10,25.79939,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-11,34.38323,A,%
+Lapland,Все объекты размещения,room_occupancy,2019-12,66.87297,A,%
+Lapland,Все объекты размещения,room_price,2015-01,106.67601,A,euros
+Lapland,Все объекты размещения,room_price,2015-02,106.63753,A,euros
+Lapland,Все объекты размещения,room_price,2015-03,110.61199,A,euros
+Lapland,Все объекты размещения,room_price,2015-04,101.70488,A,euros
+Lapland,Все объекты размещения,room_price,2015-05,71.61929,A,euros
+Lapland,Все объекты размещения,room_price,2015-06,67.84661,A,euros
+Lapland,Все объекты размещения,room_price,2015-07,65.98401,A,euros
+Lapland,Все объекты размещения,room_price,2015-08,66.06696,A,euros
+Lapland,Все объекты размещения,room_price,2015-09,77.27642,A,euros
+Lapland,Все объекты размещения,room_price,2015-10,76.40178,A,euros
+Lapland,Все объекты размещения,room_price,2015-11,88.48425,A,euros
+Lapland,Все объекты размещения,room_price,2015-12,117.31121,A,euros
+Lapland,Все объекты размещения,room_price,2016-01,107.81344,A,euros
+Lapland,Все объекты размещения,room_price,2016-02,105.77617,A,euros
+Lapland,Все объекты размещения,room_price,2016-03,115.79733,A,euros
+Lapland,Все объекты размещения,room_price,2016-04,95.76294,A,euros
+Lapland,Все объекты размещения,room_price,2016-05,72.42193,A,euros
+Lapland,Все объекты размещения,room_price,2016-06,66.46463,A,euros
+Lapland,Все объекты размещения,room_price,2016-07,66.52673,A,euros
+Lapland,Все объекты размещения,room_price,2016-08,68.86635,A,euros
+Lapland,Все объекты размещения,room_price,2016-09,81.17483,A,euros
+Lapland,Все объекты размещения,room_price,2016-10,84.68145,A,euros
+Lapland,Все объекты размещения,room_price,2016-11,99.9151,A,euros
+Lapland,Все объекты размещения,room_price,2016-12,131.02871,A,euros
+Lapland,Все объекты размещения,room_price,2017-01,119.06366,A,euros
+Lapland,Все объекты размещения,room_price,2017-02,118.85399,A,euros
+Lapland,Все объекты размещения,room_price,2017-03,120.53146,A,euros
+Lapland,Все объекты размещения,room_price,2017-04,109.40343,A,euros
+Lapland,Все объекты размещения,room_price,2017-05,78.11996,A,euros
+Lapland,Все объекты размещения,room_price,2017-06,69.80734,A,euros
+Lapland,Все объекты размещения,room_price,2017-07,70.50666,A,euros
+Lapland,Все объекты размещения,room_price,2017-08,71.7466,A,euros
+Lapland,Все объекты размещения,room_price,2017-09,83.72158,A,euros
+Lapland,Все объекты размещения,room_price,2017-10,92.32137,A,euros
+Lapland,Все объекты размещения,room_price,2017-11,111.21963,A,euros
+Lapland,Все объекты размещения,room_price,2017-12,161.80495,A,euros
+Lapland,Все объекты размещения,room_price,2018-01,138.73219,A,euros
+Lapland,Все объекты размещения,room_price,2018-02,141.07814,A,euros
+Lapland,Все объекты размещения,room_price,2018-03,140.72281,A,euros
+Lapland,Все объекты размещения,room_price,2018-04,106.83206,A,euros
+Lapland,Все объекты размещения,room_price,2018-05,78.39585,A,euros
+Lapland,Все объекты размещения,room_price,2018-06,68.85369,A,euros
+Lapland,Все объекты размещения,room_price,2018-07,77.01677,A,euros
+Lapland,Все объекты размещения,room_price,2018-08,75.50324,A,euros
+Lapland,Все объекты размещения,room_price,2018-09,85.11336,A,euros
+Lapland,Все объекты размещения,room_price,2018-10,89.63063,A,euros
+Lapland,Все объекты размещения,room_price,2018-11,113.97988,A,euros
+Lapland,Все объекты размещения,room_price,2018-12,170.3474,A,euros
+Lapland,Все объекты размещения,room_price,2019-01,148.92168,A,euros
+Lapland,Все объекты размещения,room_price,2019-02,149.75587,A,euros
+Lapland,Все объекты размещения,room_price,2019-03,151.49287,A,euros
+Lapland,Все объекты размещения,room_price,2019-04,118.55636,A,euros
+Lapland,Все объекты размещения,room_price,2019-05,90.10539,A,euros
+Lapland,Все объекты размещения,room_price,2019-06,77.13303,A,euros
+Lapland,Все объекты размещения,room_price,2019-07,79.23132,A,euros
+Lapland,Все объекты размещения,room_price,2019-08,81.83975,A,euros
+Lapland,Все объекты размещения,room_price,2019-09,94.72749,A,euros
+Lapland,Все объекты размещения,room_price,2019-10,101.3769,A,euros
+Lapland,Все объекты размещения,room_price,2019-11,117.63503,A,euros
+Lapland,Все объекты размещения,room_price,2019-12,199.35407,A,euros
+Lapland,Все объекты размещения,bed_places,2015-01,22139.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-02,22580.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-03,23030.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-04,23028.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-05,20951.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-06,24199.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-07,25021.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-08,25466.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-09,25229.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-10,21424.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-11,22819.0,A,number
+Lapland,Все объекты размещения,bed_places,2015-12,23975.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-01,24249.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-02,24578.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-03,25000.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-04,24436.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-05,20549.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-06,24144.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-07,25411.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-08,25489.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-09,25506.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-10,21944.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-11,23799.0,A,number
+Lapland,Все объекты размещения,bed_places,2016-12,24871.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-01,25342.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-02,25471.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-03,27913.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-04,25233.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-05,20424.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-06,24475.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-07,24574.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-08,25396.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-09,25729.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-10,23215.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-11,24647.0,A,number
+Lapland,Все объекты размещения,bed_places,2017-12,27244.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-01,26517.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-02,26774.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-03,27160.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-04,26408.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-05,21699.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-06,26007.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-07,26635.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-08,26868.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-09,27303.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-10,23104.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-11,26271.0,A,number
+Lapland,Все объекты размещения,bed_places,2018-12,28313.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-01,27485.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-02,27684.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-03,28217.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-04,27446.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-05,23647.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-06,26248.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-07,27007.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-08,27005.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-09,27853.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-10,24610.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-11,25996.0,A,number
+Lapland,Все объекты размещения,bed_places,2019-12,28553.0,A,number
+Lapland,Все объекты размещения,bed_occupancy,2015-01,30.50951,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-02,41.27373,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-03,42.78322,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-04,30.19504,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-05,10.64482,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-06,18.838,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-07,24.72366,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-08,20.06164,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-09,25.28753,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-10,13.0076,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-11,18.6389,A,%
+Lapland,Все объекты размещения,bed_occupancy,2015-12,46.96743,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-01,31.85576,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-02,42.31808,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-03,46.78745,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-04,28.88746,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-05,9.52552,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-06,18.21368,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-07,26.25637,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-08,22.14076,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-09,26.53624,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-10,13.39061,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-11,22.25655,A,%
+Lapland,Все объекты размещения,bed_occupancy,2016-12,54.52965,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-01,39.25616,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-02,48.08427,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-03,43.83265,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-04,33.35606,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-05,10.73908,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-06,19.01042,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-07,28.31614,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-08,23.16677,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-09,25.8557,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-10,13.90543,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-11,23.42532,A,%
+Lapland,Все объекты размещения,bed_occupancy,2017-12,55.49285,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-01,39.4503,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-02,48.99129,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-03,47.73484,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-04,30.04009,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-05,8.83989,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-06,17.40904,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-07,25.01467,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-08,21.28759,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-09,24.33155,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-10,14.11196,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-11,22.93238,A,%
+Lapland,Все объекты размещения,bed_occupancy,2018-12,55.75354,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-01,39.91622,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-02,49.34613,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-03,46.03074,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-04,29.53446,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-05,13.01312,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-06,19.15566,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-07,25.46046,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-08,21.85374,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-09,23.76757,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-10,15.2691,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-11,22.80561,A,%
+Lapland,Все объекты размещения,bed_occupancy,2019-12,57.77113,A,%
+Lapland,Все объекты размещения,night_price,2015-01,51.79363,A,euros
+Lapland,Все объекты размещения,night_price,2015-02,51.3448,A,euros
+Lapland,Все объекты размещения,night_price,2015-03,53.32374,A,euros
+Lapland,Все объекты размещения,night_price,2015-04,43.7576,A,euros
+Lapland,Все объекты размещения,night_price,2015-05,43.21597,A,euros
+Lapland,Все объекты размещения,night_price,2015-06,34.07265,A,euros
+Lapland,Все объекты размещения,night_price,2015-07,27.93611,A,euros
+Lapland,Все объекты размещения,night_price,2015-08,32.33385,A,euros
+Lapland,Все объекты размещения,night_price,2015-09,40.4853,A,euros
+Lapland,Все объекты размещения,night_price,2015-10,43.50933,A,euros
+Lapland,Все объекты размещения,night_price,2015-11,48.6301,A,euros
+Lapland,Все объекты размещения,night_price,2015-12,48.65275,A,euros
+Lapland,Все объекты размещения,night_price,2016-01,52.47328,A,euros
+Lapland,Все объекты размещения,night_price,2016-02,51.77899,A,euros
+Lapland,Все объекты размещения,night_price,2016-03,52.64102,A,euros
+Lapland,Все объекты размещения,night_price,2016-04,44.63284,A,euros
+Lapland,Все объекты размещения,night_price,2016-05,44.01717,A,euros
+Lapland,Все объекты размещения,night_price,2016-06,32.38018,A,euros
+Lapland,Все объекты размещения,night_price,2016-07,28.18361,A,euros
+Lapland,Все объекты размещения,night_price,2016-08,34.0271,A,euros
+Lapland,Все объекты размещения,night_price,2016-09,40.52496,A,euros
+Lapland,Все объекты размещения,night_price,2016-10,44.76094,A,euros
+Lapland,Все объекты размещения,night_price,2016-11,50.99423,A,euros
+Lapland,Все объекты размещения,night_price,2016-12,51.57452,A,euros
+Lapland,Все объекты размещения,night_price,2017-01,57.89069,A,euros
+Lapland,Все объекты размещения,night_price,2017-02,56.14571,A,euros
+Lapland,Все объекты размещения,night_price,2017-03,55.93538,A,euros
+Lapland,Все объекты размещения,night_price,2017-04,45.32575,A,euros
+Lapland,Все объекты размещения,night_price,2017-05,46.12648,A,euros
+Lapland,Все объекты размещения,night_price,2017-06,35.33371,A,euros
+Lapland,Все объекты размещения,night_price,2017-07,30.49345,A,euros
+Lapland,Все объекты размещения,night_price,2017-08,35.47527,A,euros
+Lapland,Все объекты размещения,night_price,2017-09,42.8024,A,euros
+Lapland,Все объекты размещения,night_price,2017-10,50.21123,A,euros
+Lapland,Все объекты размещения,night_price,2017-11,57.28757,A,euros
+Lapland,Все объекты размещения,night_price,2017-12,63.20875,A,euros
+Lapland,Все объекты размещения,night_price,2018-01,66.04764,A,euros
+Lapland,Все объекты размещения,night_price,2018-02,66.59935,A,euros
+Lapland,Все объекты размещения,night_price,2018-03,64.35961,A,euros
+Lapland,Все объекты размещения,night_price,2018-04,47.52048,A,euros
+Lapland,Все объекты размещения,night_price,2018-05,43.35754,A,euros
+Lapland,Все объекты размещения,night_price,2018-06,37.31154,A,euros
+Lapland,Все объекты размещения,night_price,2018-07,32.40602,A,euros
+Lapland,Все объекты размещения,night_price,2018-08,36.25288,A,euros
+Lapland,Все объекты размещения,night_price,2018-09,44.28278,A,euros
+Lapland,Все объекты размещения,night_price,2018-10,50.1032,A,euros
+Lapland,Все объекты размещения,night_price,2018-11,59.66967,A,euros
+Lapland,Все объекты размещения,night_price,2018-12,66.94709,A,euros
+Lapland,Все объекты размещения,night_price,2019-01,70.53451,A,euros
+Lapland,Все объекты размещения,night_price,2019-02,70.43806,A,euros
+Lapland,Все объекты размещения,night_price,2019-03,70.33639,A,euros
+Lapland,Все объекты размещения,night_price,2019-04,51.10254,A,euros
+Lapland,Все объекты размещения,night_price,2019-05,58.61209,A,euros
+Lapland,Все объекты размещения,night_price,2019-06,39.01136,A,euros
+Lapland,Все объекты размещения,night_price,2019-07,32.9089,A,euros
+Lapland,Все объекты размещения,night_price,2019-08,39.90987,A,euros
+Lapland,Все объекты размещения,night_price,2019-09,49.26558,A,euros
+Lapland,Все объекты размещения,night_price,2019-10,55.39572,A,euros
+Lapland,Все объекты размещения,night_price,2019-11,59.68739,A,euros
+Lapland,Все объекты размещения,night_price,2019-12,77.09394,A,euros
+Lapland,Гостиницы,establishments,2015-01,89.0,A,number
+Lapland,Гостиницы,establishments,2015-02,90.0,A,number
+Lapland,Гостиницы,establishments,2015-03,91.0,A,number
+Lapland,Гостиницы,establishments,2015-04,90.0,A,number
+Lapland,Гостиницы,establishments,2015-05,74.0,A,number
+Lapland,Гостиницы,establishments,2015-06,81.0,A,number
+Lapland,Гостиницы,establishments,2015-07,85.0,A,number
+Lapland,Гостиницы,establishments,2015-08,88.0,A,number
+Lapland,Гостиницы,establishments,2015-09,90.0,A,number
+Lapland,Гостиницы,establishments,2015-10,77.0,A,number
+Lapland,Гостиницы,establishments,2015-11,83.0,A,number
+Lapland,Гостиницы,establishments,2015-12,90.0,A,number
+Lapland,Гостиницы,establishments,2016-01,91.0,A,number
+Lapland,Гостиницы,establishments,2016-02,92.0,A,number
+Lapland,Гостиницы,establishments,2016-03,94.0,A,number
+Lapland,Гостиницы,establishments,2016-04,91.0,A,number
+Lapland,Гостиницы,establishments,2016-05,70.0,A,number
+Lapland,Гостиницы,establishments,2016-06,76.0,A,number
+Lapland,Гостиницы,establishments,2016-07,85.0,A,number
+Lapland,Гостиницы,establishments,2016-08,86.0,A,number
+Lapland,Гостиницы,establishments,2016-09,90.0,A,number
+Lapland,Гостиницы,establishments,2016-10,76.0,A,number
+Lapland,Гостиницы,establishments,2016-11,87.0,A,number
+Lapland,Гостиницы,establishments,2016-12,94.0,A,number
+Lapland,Гостиницы,establishments,2017-01,96.0,A,number
+Lapland,Гостиницы,establishments,2017-02,96.0,A,number
+Lapland,Гостиницы,establishments,2017-03,98.0,A,number
+Lapland,Гостиницы,establishments,2017-04,95.0,A,number
+Lapland,Гостиницы,establishments,2017-05,72.0,A,number
+Lapland,Гостиницы,establishments,2017-06,82.0,A,number
+Lapland,Гостиницы,establishments,2017-07,83.0,A,number
+Lapland,Гостиницы,establishments,2017-08,85.0,A,number
+Lapland,Гостиницы,establishments,2017-09,89.0,A,number
+Lapland,Гостиницы,establishments,2017-10,83.0,A,number
+Lapland,Гостиницы,establishments,2017-11,93.0,A,number
+Lapland,Гостиницы,establishments,2017-12,104.0,A,number
+Lapland,Гостиницы,establishments,2018-01,102.0,A,number
+Lapland,Гостиницы,establishments,2018-02,103.0,A,number
+Lapland,Гостиницы,establishments,2018-03,104.0,A,number
+Lapland,Гостиницы,establishments,2018-04,97.0,A,number
+Lapland,Гостиницы,establishments,2018-05,73.0,A,number
+Lapland,Гостиницы,establishments,2018-06,85.0,A,number
+Lapland,Гостиницы,establishments,2018-07,91.0,A,number
+Lapland,Гостиницы,establishments,2018-08,92.0,A,number
+Lapland,Гостиницы,establishments,2018-09,97.0,A,number
+Lapland,Гостиницы,establishments,2018-10,84.0,A,number
+Lapland,Гостиницы,establishments,2018-11,96.0,A,number
+Lapland,Гостиницы,establishments,2018-12,104.0,A,number
+Lapland,Гостиницы,establishments,2019-01,106.0,A,number
+Lapland,Гостиницы,establishments,2019-02,106.0,A,number
+Lapland,Гостиницы,establishments,2019-03,107.0,A,number
+Lapland,Гостиницы,establishments,2019-04,101.0,A,number
+Lapland,Гостиницы,establishments,2019-05,78.0,A,number
+Lapland,Гостиницы,establishments,2019-06,87.0,A,number
+Lapland,Гостиницы,establishments,2019-07,92.0,A,number
+Lapland,Гостиницы,establishments,2019-08,92.0,A,number
+Lapland,Гостиницы,establishments,2019-09,99.0,A,number
+Lapland,Гостиницы,establishments,2019-10,90.0,A,number
+Lapland,Гостиницы,establishments,2019-11,98.0,A,number
+Lapland,Гостиницы,establishments,2019-12,110.0,A,number
+Lapland,Гостиницы,rooms,2015-01,6126.0,A,number
+Lapland,Гостиницы,rooms,2015-02,6288.0,A,number
+Lapland,Гостиницы,rooms,2015-03,6360.0,A,number
+Lapland,Гостиницы,rooms,2015-04,6295.0,A,number
+Lapland,Гостиницы,rooms,2015-05,5247.0,A,number
+Lapland,Гостиницы,rooms,2015-06,5556.0,A,number
+Lapland,Гостиницы,rooms,2015-07,5775.0,A,number
+Lapland,Гостиницы,rooms,2015-08,5952.0,A,number
+Lapland,Гостиницы,rooms,2015-09,6274.0,A,number
+Lapland,Гостиницы,rooms,2015-10,5295.0,A,number
+Lapland,Гостиницы,rooms,2015-11,5946.0,A,number
+Lapland,Гостиницы,rooms,2015-12,6349.0,A,number
+Lapland,Гостиницы,rooms,2016-01,6460.0,A,number
+Lapland,Гостиницы,rooms,2016-02,6561.0,A,number
+Lapland,Гостиницы,rooms,2016-03,6635.0,A,number
+Lapland,Гостиницы,rooms,2016-04,6420.0,A,number
+Lapland,Гостиницы,rooms,2016-05,4737.0,A,number
+Lapland,Гостиницы,rooms,2016-06,5373.0,A,number
+Lapland,Гостиницы,rooms,2016-07,5869.0,A,number
+Lapland,Гостиницы,rooms,2016-08,5934.0,A,number
+Lapland,Гостиницы,rooms,2016-09,6336.0,A,number
+Lapland,Гостиницы,rooms,2016-10,5442.0,A,number
+Lapland,Гостиницы,rooms,2016-11,6317.0,A,number
+Lapland,Гостиницы,rooms,2016-12,6683.0,A,number
+Lapland,Гостиницы,rooms,2017-01,6787.0,A,number
+Lapland,Гостиницы,rooms,2017-02,6797.0,A,number
+Lapland,Гостиницы,rooms,2017-03,6953.0,A,number
+Lapland,Гостиницы,rooms,2017-04,6546.0,A,number
+Lapland,Гостиницы,rooms,2017-05,4729.0,A,number
+Lapland,Гостиницы,rooms,2017-06,5579.0,A,number
+Lapland,Гостиницы,rooms,2017-07,5606.0,A,number
+Lapland,Гостиницы,rooms,2017-08,5887.0,A,number
+Lapland,Гостиницы,rooms,2017-09,6221.0,A,number
+Lapland,Гостиницы,rooms,2017-10,5935.0,A,number
+Lapland,Гостиницы,rooms,2017-11,6530.0,A,number
+Lapland,Гостиницы,rooms,2017-12,7233.0,A,number
+Lapland,Гостиницы,rooms,2018-01,7241.0,A,number
+Lapland,Гостиницы,rooms,2018-02,7240.0,A,number
+Lapland,Гостиницы,rooms,2018-03,7285.0,A,number
+Lapland,Гостиницы,rooms,2018-04,6917.0,A,number
+Lapland,Гостиницы,rooms,2018-05,5075.0,A,number
+Lapland,Гостиницы,rooms,2018-06,6125.0,A,number
+Lapland,Гостиницы,rooms,2018-07,6331.0,A,number
+Lapland,Гостиницы,rooms,2018-08,6455.0,A,number
+Lapland,Гостиницы,rooms,2018-09,6858.0,A,number
+Lapland,Гостиницы,rooms,2018-10,5766.0,A,number
+Lapland,Гостиницы,rooms,2018-11,7028.0,A,number
+Lapland,Гостиницы,rooms,2018-12,7530.0,A,number
+Lapland,Гостиницы,rooms,2019-01,7459.0,A,number
+Lapland,Гостиницы,rooms,2019-02,7482.0,A,number
+Lapland,Гостиницы,rooms,2019-03,7557.0,A,number
+Lapland,Гостиницы,rooms,2019-04,7232.0,A,number
+Lapland,Гостиницы,rooms,2019-05,5785.0,A,number
+Lapland,Гостиницы,rooms,2019-06,6246.0,A,number
+Lapland,Гостиницы,rooms,2019-07,6594.0,A,number
+Lapland,Гостиницы,rooms,2019-08,6637.0,A,number
+Lapland,Гостиницы,rooms,2019-09,7115.0,A,number
+Lapland,Гостиницы,rooms,2019-10,6349.0,A,number
+Lapland,Гостиницы,rooms,2019-11,6930.0,A,number
+Lapland,Гостиницы,rooms,2019-12,7713.0,A,number
+Lapland,Гостиницы,room_occupancy,2015-01,48.97694,A,%
+Lapland,Гостиницы,room_occupancy,2015-02,63.12206,A,%
+Lapland,Гостиницы,room_occupancy,2015-03,64.32734,A,%
+Lapland,Гостиницы,room_occupancy,2015-04,41.02594,A,%
+Lapland,Гостиницы,room_occupancy,2015-05,24.73291,A,%
+Lapland,Гостиницы,room_occupancy,2015-06,36.10881,A,%
+Lapland,Гостиницы,room_occupancy,2015-07,38.17802,A,%
+Lapland,Гостиницы,room_occupancy,2015-08,35.51554,A,%
+Lapland,Гостиницы,room_occupancy,2015-09,44.17022,A,%
+Lapland,Гостиницы,room_occupancy,2015-10,26.08722,A,%
+Lapland,Гостиницы,room_occupancy,2015-11,35.13667,A,%
+Lapland,Гостиницы,room_occupancy,2015-12,64.68446,A,%
+Lapland,Гостиницы,room_occupancy,2016-01,52.23037,A,%
+Lapland,Гостиницы,room_occupancy,2016-02,67.49844,A,%
+Lapland,Гостиницы,room_occupancy,2016-03,67.08441,A,%
+Lapland,Гостиницы,room_occupancy,2016-04,42.45819,A,%
+Lapland,Гостиницы,room_occupancy,2016-05,22.55182,A,%
+Lapland,Гостиницы,room_occupancy,2016-06,33.18684,A,%
+Lapland,Гостиницы,room_occupancy,2016-07,39.94117,A,%
+Lapland,Гостиницы,room_occupancy,2016-08,39.04795,A,%
+Lapland,Гостиницы,room_occupancy,2016-09,44.08052,A,%
+Lapland,Гостиницы,room_occupancy,2016-10,25.63745,A,%
+Lapland,Гостиницы,room_occupancy,2016-11,40.08468,A,%
+Lapland,Гостиницы,room_occupancy,2016-12,70.32634,A,%
+Lapland,Гостиницы,room_occupancy,2017-01,63.77827,A,%
+Lapland,Гостиницы,room_occupancy,2017-02,72.64191,A,%
+Lapland,Гостиницы,room_occupancy,2017-03,69.22733,A,%
+Lapland,Гостиницы,room_occupancy,2017-04,44.70315,A,%
+Lapland,Гостиницы,room_occupancy,2017-05,25.04764,A,%
+Lapland,Гостиницы,room_occupancy,2017-06,36.39835,A,%
+Lapland,Гостиницы,room_occupancy,2017-07,43.61414,A,%
+Lapland,Гостиницы,room_occupancy,2017-08,41.70091,A,%
+Lapland,Гостиницы,room_occupancy,2017-09,44.53614,A,%
+Lapland,Гостиницы,room_occupancy,2017-10,26.2941,A,%
+Lapland,Гостиницы,room_occupancy,2017-11,42.32778,A,%
+Lapland,Гостиницы,room_occupancy,2017-12,71.83707,A,%
+Lapland,Гостиницы,room_occupancy,2018-01,60.27235,A,%
+Lapland,Гостиницы,room_occupancy,2018-02,73.20059,A,%
+Lapland,Гостиницы,room_occupancy,2018-03,69.85851,A,%
+Lapland,Гостиницы,room_occupancy,2018-04,43.43509,A,%
+Lapland,Гостиницы,room_occupancy,2018-05,19.77547,A,%
+Lapland,Гостиницы,room_occupancy,2018-06,33.88885,A,%
+Lapland,Гостиницы,room_occupancy,2018-07,36.87846,A,%
+Lapland,Гостиницы,room_occupancy,2018-08,34.73482,A,%
+Lapland,Гостиницы,room_occupancy,2018-09,41.35951,A,%
+Lapland,Гостиницы,room_occupancy,2018-10,27.78492,A,%
+Lapland,Гостиницы,room_occupancy,2018-11,40.18613,A,%
+Lapland,Гостиницы,room_occupancy,2018-12,72.51864,A,%
+Lapland,Гостиницы,room_occupancy,2019-01,60.76684,A,%
+Lapland,Гостиницы,room_occupancy,2019-02,73.5017,A,%
+Lapland,Гостиницы,room_occupancy,2019-03,68.25182,A,%
+Lapland,Гостиницы,room_occupancy,2019-04,40.60861,A,%
+Lapland,Гостиницы,room_occupancy,2019-05,31.36023,A,%
+Lapland,Гостиницы,room_occupancy,2019-06,34.93749,A,%
+Lapland,Гостиницы,room_occupancy,2019-07,36.36364,A,%
+Lapland,Гостиницы,room_occupancy,2019-08,36.33646,A,%
+Lapland,Гостиницы,room_occupancy,2019-09,39.49244,A,%
+Lapland,Гостиницы,room_occupancy,2019-10,28.46586,A,%
+Lapland,Гостиницы,room_occupancy,2019-11,38.81983,A,%
+Lapland,Гостиницы,room_occupancy,2019-12,72.51257,A,%
+Lapland,Гостиницы,room_price,2015-01,107.84486,A,euros
+Lapland,Гостиницы,room_price,2015-02,106.62807,A,euros
+Lapland,Гостиницы,room_price,2015-03,110.99055,A,euros
+Lapland,Гостиницы,room_price,2015-04,100.97887,A,euros
+Lapland,Гостиницы,room_price,2015-05,71.38917,A,euros
+Lapland,Гостиницы,room_price,2015-06,68.50422,A,euros
+Lapland,Гостиницы,room_price,2015-07,67.66877,A,euros
+Lapland,Гостиницы,room_price,2015-08,68.08957,A,euros
+Lapland,Гостиницы,room_price,2015-09,80.37431,A,euros
+Lapland,Гостиницы,room_price,2015-10,79.83227,A,euros
+Lapland,Гостиницы,room_price,2015-11,91.15792,A,euros
+Lapland,Гостиницы,room_price,2015-12,121.06551,A,euros
+Lapland,Гостиницы,room_price,2016-01,110.19581,A,euros
+Lapland,Гостиницы,room_price,2016-02,108.37457,A,euros
+Lapland,Гостиницы,room_price,2016-03,117.24223,A,euros
+Lapland,Гостиницы,room_price,2016-04,97.19382,A,euros
+Lapland,Гостиницы,room_price,2016-05,74.22427,A,euros
+Lapland,Гостиницы,room_price,2016-06,68.16887,A,euros
+Lapland,Гостиницы,room_price,2016-07,69.35348,A,euros
+Lapland,Гостиницы,room_price,2016-08,71.78229,A,euros
+Lapland,Гостиницы,room_price,2016-09,84.06077,A,euros
+Lapland,Гостиницы,room_price,2016-10,89.90251,A,euros
+Lapland,Гостиницы,room_price,2016-11,102.88885,A,euros
+Lapland,Гостиницы,room_price,2016-12,137.40959,A,euros
+Lapland,Гостиницы,room_price,2017-01,123.09589,A,euros
+Lapland,Гостиницы,room_price,2017-02,122.82695,A,euros
+Lapland,Гостиницы,room_price,2017-03,121.46333,A,euros
+Lapland,Гостиницы,room_price,2017-04,111.29698,A,euros
+Lapland,Гостиницы,room_price,2017-05,79.94327,A,euros
+Lapland,Гостиницы,room_price,2017-06,71.34746,A,euros
+Lapland,Гостиницы,room_price,2017-07,73.2743,A,euros
+Lapland,Гостиницы,room_price,2017-08,74.29301,A,euros
+Lapland,Гостиницы,room_price,2017-09,88.50176,A,euros
+Lapland,Гостиницы,room_price,2017-10,98.46253,A,euros
+Lapland,Гостиницы,room_price,2017-11,115.27981,A,euros
+Lapland,Гостиницы,room_price,2017-12,170.14774,A,euros
+Lapland,Гостиницы,room_price,2018-01,145.60868,A,euros
+Lapland,Гостиницы,room_price,2018-02,148.00113,A,euros
+Lapland,Гостиницы,room_price,2018-03,145.30635,A,euros
+Lapland,Гостиницы,room_price,2018-04,108.57634,A,euros
+Lapland,Гостиницы,room_price,2018-05,81.10644,A,euros
+Lapland,Гостиницы,room_price,2018-06,70.10929,A,euros
+Lapland,Гостиницы,room_price,2018-07,81.55528,A,euros
+Lapland,Гостиницы,room_price,2018-08,79.1263,A,euros
+Lapland,Гостиницы,room_price,2018-09,89.69134,A,euros
+Lapland,Гостиницы,room_price,2018-10,95.56749,A,euros
+Lapland,Гостиницы,room_price,2018-11,118.72244,A,euros
+Lapland,Гостиницы,room_price,2018-12,177.14795,A,euros
+Lapland,Гостиницы,room_price,2019-01,152.60019,A,euros
+Lapland,Гостиницы,room_price,2019-02,151.65339,A,euros
+Lapland,Гостиницы,room_price,2019-03,150.65017,A,euros
+Lapland,Гостиницы,room_price,2019-04,114.95173,A,euros
+Lapland,Гостиницы,room_price,2019-05,91.07433,A,euros
+Lapland,Гостиницы,room_price,2019-06,76.87147,A,euros
+Lapland,Гостиницы,room_price,2019-07,77.13001,A,euros
+Lapland,Гостиницы,room_price,2019-08,81.47176,A,euros
+Lapland,Гостиницы,room_price,2019-09,95.45946,A,euros
+Lapland,Гостиницы,room_price,2019-10,102.2822,A,euros
+Lapland,Гостиницы,room_price,2019-11,118.35375,A,euros
+Lapland,Гостиницы,room_price,2019-12,205.53596,A,euros
+Lapland,Гостиницы,bed_places,2015-01,15450.0,A,number
+Lapland,Гостиницы,bed_places,2015-02,15765.0,A,number
+Lapland,Гостиницы,bed_places,2015-03,15944.0,A,number
+Lapland,Гостиницы,bed_places,2015-04,15810.0,A,number
+Lapland,Гостиницы,bed_places,2015-05,13111.0,A,number
+Lapland,Гостиницы,bed_places,2015-06,13767.0,A,number
+Lapland,Гостиницы,bed_places,2015-07,14362.0,A,number
+Lapland,Гостиницы,bed_places,2015-08,14765.0,A,number
+Lapland,Гостиницы,bed_places,2015-09,15587.0,A,number
+Lapland,Гостиницы,bed_places,2015-10,13088.0,A,number
+Lapland,Гостиницы,bed_places,2015-11,14674.0,A,number
+Lapland,Гостиницы,bed_places,2015-12,15878.0,A,number
+Lapland,Гостиницы,bed_places,2016-01,16079.0,A,number
+Lapland,Гостиницы,bed_places,2016-02,16238.0,A,number
+Lapland,Гостиницы,bed_places,2016-03,16372.0,A,number
+Lapland,Гостиницы,bed_places,2016-04,15684.0,A,number
+Lapland,Гостиницы,bed_places,2016-05,11841.0,A,number
+Lapland,Гостиницы,bed_places,2016-06,13611.0,A,number
+Lapland,Гостиницы,bed_places,2016-07,14847.0,A,number
+Lapland,Гостиницы,bed_places,2016-08,14944.0,A,number
+Lapland,Гостиницы,bed_places,2016-09,15911.0,A,number
+Lapland,Гостиницы,bed_places,2016-10,13745.0,A,number
+Lapland,Гостиницы,bed_places,2016-11,15756.0,A,number
+Lapland,Гостиницы,bed_places,2016-12,16625.0,A,number
+Lapland,Гостиницы,bed_places,2017-01,16963.0,A,number
+Lapland,Гостиницы,bed_places,2017-02,16962.0,A,number
+Lapland,Гостиницы,bed_places,2017-03,18975.0,A,number
+Lapland,Гостиницы,bed_places,2017-04,16311.0,A,number
+Lapland,Гостиницы,bed_places,2017-05,11651.0,A,number
+Lapland,Гостиницы,bed_places,2017-06,13761.0,A,number
+Lapland,Гостиницы,bed_places,2017-07,13880.0,A,number
+Lapland,Гостиницы,bed_places,2017-08,14661.0,A,number
+Lapland,Гостиницы,bed_places,2017-09,15543.0,A,number
+Lapland,Гостиницы,bed_places,2017-10,14738.0,A,number
+Lapland,Гостиницы,bed_places,2017-11,16298.0,A,number
+Lapland,Гостиницы,bed_places,2017-12,18481.0,A,number
+Lapland,Гостиницы,bed_places,2018-01,18003.0,A,number
+Lapland,Гостиницы,bed_places,2018-02,18164.0,A,number
+Lapland,Гостиницы,bed_places,2018-03,18145.0,A,number
+Lapland,Гостиницы,bed_places,2018-04,17272.0,A,number
+Lapland,Гостиницы,bed_places,2018-05,12865.0,A,number
+Lapland,Гостиницы,bed_places,2018-06,15302.0,A,number
+Lapland,Гостиницы,bed_places,2018-07,16030.0,A,number
+Lapland,Гостиницы,bed_places,2018-08,16247.0,A,number
+Lapland,Гостиницы,bed_places,2018-09,17309.0,A,number
+Lapland,Гостиницы,bed_places,2018-10,14403.0,A,number
+Lapland,Гостиницы,bed_places,2018-11,17871.0,A,number
+Lapland,Гостиницы,bed_places,2018-12,19396.0,A,number
+Lapland,Гостиницы,bed_places,2019-01,18676.0,A,number
+Lapland,Гостиницы,bed_places,2019-02,18720.0,A,number
+Lapland,Гостиницы,bed_places,2019-03,18810.0,A,number
+Lapland,Гостиницы,bed_places,2019-04,18169.0,A,number
+Lapland,Гостиницы,bed_places,2019-05,14680.0,A,number
+Lapland,Гостиницы,bed_places,2019-06,15662.0,A,number
+Lapland,Гостиницы,bed_places,2019-07,16408.0,A,number
+Lapland,Гостиницы,bed_places,2019-08,16376.0,A,number
+Lapland,Гостиницы,bed_places,2019-09,17644.0,A,number
+Lapland,Гостиницы,bed_places,2019-10,15813.0,A,number
+Lapland,Гостиницы,bed_places,2019-11,17135.0,A,number
+Lapland,Гостиницы,bed_places,2019-12,19512.0,A,number
+Lapland,Гостиницы,bed_occupancy,2015-01,36.10748,A,%
+Lapland,Гостиницы,bed_occupancy,2015-02,47.16732,A,%
+Lapland,Гостиницы,bed_occupancy,2015-03,47.05886,A,%
+Lapland,Гостиницы,bed_occupancy,2015-04,32.22953,A,%
+Lapland,Гостиницы,bed_occupancy,2015-05,15.80402,A,%
+Lapland,Гостиницы,bed_occupancy,2015-06,25.23532,A,%
+Lapland,Гостиницы,bed_occupancy,2015-07,30.33267,A,%
+Lapland,Гостиницы,bed_occupancy,2015-08,25.5307,A,%
+Lapland,Гостиницы,bed_occupancy,2015-09,30.98411,A,%
+Lapland,Гостиницы,bed_occupancy,2015-10,17.47519,A,%
+Lapland,Гостиницы,bed_occupancy,2015-11,24.3456,A,%
+Lapland,Гостиницы,bed_occupancy,2015-12,59.14379,A,%
+Lapland,Гостиницы,bed_occupancy,2016-01,38.91189,A,%
+Lapland,Гостиницы,bed_occupancy,2016-02,50.58974,A,%
+Lapland,Гостиницы,bed_occupancy,2016-03,53.34525,A,%
+Lapland,Гостиницы,bed_occupancy,2016-04,32.85442,A,%
+Lapland,Гостиницы,bed_occupancy,2016-05,13.68511,A,%
+Lapland,Гостиницы,bed_occupancy,2016-06,23.0519,A,%
+Lapland,Гостиницы,bed_occupancy,2016-07,30.97626,A,%
+Lapland,Гостиницы,bed_occupancy,2016-08,27.51659,A,%
+Lapland,Гостиницы,bed_occupancy,2016-09,31.12706,A,%
+Lapland,Гостиницы,bed_occupancy,2016-10,17.13713,A,%
+Lapland,Гостиницы,bed_occupancy,2016-11,27.71908,A,%
+Lapland,Гостиницы,bed_occupancy,2016-12,68.73824,A,%
+Lapland,Гостиницы,bed_occupancy,2017-01,47.85547,A,%
+Lapland,Гостиницы,bed_occupancy,2017-02,56.10197,A,%
+Lapland,Гостиницы,bed_occupancy,2017-03,48.07864,A,%
+Lapland,Гостиницы,bed_occupancy,2017-04,36.66493,A,%
+Lapland,Гостиницы,bed_occupancy,2017-05,15.74941,A,%
+Lapland,Гостиницы,bed_occupancy,2017-06,25.46591,A,%
+Lapland,Гостиницы,bed_occupancy,2017-07,34.0499,A,%
+Lapland,Гостиницы,bed_occupancy,2017-08,29.68561,A,%
+Lapland,Гостиницы,bed_occupancy,2017-09,30.86024,A,%
+Lapland,Гостиницы,bed_occupancy,2017-10,17.7309,A,%
+Lapland,Гостиницы,bed_occupancy,2017-11,29.30121,A,%
+Lapland,Гостиницы,bed_occupancy,2017-12,67.02596,A,%
+Lapland,Гостиницы,bed_occupancy,2018-01,46.67128,A,%
+Lapland,Гостиницы,bed_occupancy,2018-02,55.98002,A,%
+Lapland,Гостиницы,bed_occupancy,2018-03,53.63206,A,%
+Lapland,Гостиницы,bed_occupancy,2018-04,32.3083,A,%
+Lapland,Гостиницы,bed_occupancy,2018-05,12.03529,A,%
+Lapland,Гостиницы,bed_occupancy,2018-06,21.93552,A,%
+Lapland,Гостиницы,bed_occupancy,2018-07,27.64471,A,%
+Lapland,Гостиницы,bed_occupancy,2018-08,25.6521,A,%
+Lapland,Гостиницы,bed_occupancy,2018-09,28.15104,A,%
+Lapland,Гостиницы,bed_occupancy,2018-10,17.68036,A,%
+Lapland,Гостиницы,bed_occupancy,2018-11,28.66603,A,%
+Lapland,Гостиницы,bed_occupancy,2018-12,67.35937,A,%
+Lapland,Гостиницы,bed_occupancy,2019-01,47.02379,A,%
+Lapland,Гостиницы,bed_occupancy,2019-02,56.73635,A,%
+Lapland,Гостиницы,bed_occupancy,2019-03,51.68892,A,%
+Lapland,Гостиницы,bed_occupancy,2019-04,31.48093,A,%
+Lapland,Гостиницы,bed_occupancy,2019-05,18.29554,A,%
+Lapland,Гостиницы,bed_occupancy,2019-06,23.72232,A,%
+Lapland,Гостиницы,bed_occupancy,2019-07,28.55762,A,%
+Lapland,Гостиницы,bed_occupancy,2019-08,26.18734,A,%
+Lapland,Гостиницы,bed_occupancy,2019-09,27.10476,A,%
+Lapland,Гостиницы,bed_occupancy,2019-10,19.15564,A,%
+Lapland,Гостиницы,bed_occupancy,2019-11,29.17583,A,%
+Lapland,Гостиницы,bed_occupancy,2019-12,70.16364,A,%
+Lapland,Гостиницы,night_price,2015-01,58.11703,A,euros
+Lapland,Гостиницы,night_price,2015-02,56.78649,A,euros
+Lapland,Гостиницы,night_price,2015-03,60.52311,A,euros
+Lapland,Гостиницы,night_price,2015-04,51.09739,A,euros
+Lapland,Гостиницы,night_price,2015-05,45.27718,A,euros
+Lapland,Гостиницы,night_price,2015-06,39.5665,A,euros
+Lapland,Гостиницы,night_price,2015-07,33.73784,A,euros
+Lapland,Гостиницы,night_price,2015-08,37.94394,A,euros
+Lapland,Гостиницы,night_price,2015-09,45.9552,A,euros
+Lapland,Гостиницы,night_price,2015-10,48.53766,A,euros
+Lapland,Гостиницы,night_price,2015-11,53.3085,A,euros
+Lapland,Гостиницы,night_price,2015-12,53.11375,A,euros
+Lapland,Гостиницы,night_price,2016-01,59.32001,A,euros
+Lapland,Гостиницы,night_price,2016-02,58.10252,A,euros
+Lapland,Гостиницы,night_price,2016-03,59.50348,A,euros
+Lapland,Гостиницы,night_price,2016-04,51.14887,A,euros
+Lapland,Гостиницы,night_price,2016-05,49.73162,A,euros
+Lapland,Гостиницы,night_price,2016-06,38.31574,A,euros
+Lapland,Гостиницы,night_price,2016-07,34.78639,A,euros
+Lapland,Гостиницы,night_price,2016-08,40.10007,A,euros
+Lapland,Гостиницы,night_price,2016-09,47.24488,A,euros
+Lapland,Гостиницы,night_price,2016-10,52.98192,A,euros
+Lapland,Гостиницы,night_price,2016-11,59.36815,A,euros
+Lapland,Гостиницы,night_price,2016-12,57.16677,A,euros
+Lapland,Гостиницы,night_price,2017-01,65.67857,A,euros
+Lapland,Гостиницы,night_price,2017-02,64.4366,A,euros
+Lapland,Гостиницы,night_price,2017-03,64.51807,A,euros
+Lapland,Гостиницы,night_price,2017-04,54.14776,A,euros
+Lapland,Гостиницы,night_price,2017-05,52.10926,A,euros
+Lapland,Гостиницы,night_price,2017-06,40.98705,A,euros
+Lapland,Гостиницы,night_price,2017-07,37.18432,A,euros
+Lapland,Гостиницы,night_price,2017-08,41.41425,A,euros
+Lapland,Гостиницы,night_price,2017-09,50.52911,A,euros
+Lapland,Гостиницы,night_price,2017-10,59.23206,A,euros
+Lapland,Гостиницы,night_price,2017-11,67.63113,A,euros
+Lapland,Гостиницы,night_price,2017-12,71.17411,A,euros
+Lapland,Гостиницы,night_price,2018-01,76.47864,A,euros
+Lapland,Гостиницы,night_price,2018-02,77.60143,A,euros
+Lapland,Гостиницы,night_price,2018-03,76.29567,A,euros
+Lapland,Гостиницы,night_price,2018-04,57.99446,A,euros
+Lapland,Гостиницы,night_price,2018-05,53.8548,A,euros
+Lapland,Гостиницы,night_price,2018-06,43.4964,A,euros
+Lapland,Гостиницы,night_price,2018-07,42.55332,A,euros
+Lapland,Гостиницы,night_price,2018-08,42.61301,A,euros
+Lapland,Гостиницы,night_price,2018-09,52.16709,A,euros
+Lapland,Гостиницы,night_price,2018-10,60.49095,A,euros
+Lapland,Гостиницы,night_price,2018-11,67.40376,A,euros
+Lapland,Гостиницы,night_price,2018-12,73.18325,A,euros
+Lapland,Гостиницы,night_price,2019-01,79.10988,A,euros
+Lapland,Гостиницы,night_price,2019-02,78.44261,A,euros
+Lapland,Гостиницы,night_price,2019-03,79.42643,A,euros
+Lapland,Гостиницы,night_price,2019-04,58.04567,A,euros
+Lapland,Гостиницы,night_price,2019-05,62.48202,A,euros
+Lapland,Гостиницы,night_price,2019-06,44.40617,A,euros
+Lapland,Гостиницы,night_price,2019-07,38.90504,A,euros
+Lapland,Гостиницы,night_price,2019-08,45.40849,A,euros
+Lapland,Гостиницы,night_price,2019-09,56.28446,A,euros
+Lapland,Гостиницы,night_price,2019-10,61.0465,A,euros
+Lapland,Гостиницы,night_price,2019-11,65.36943,A,euros
+Lapland,Гостиницы,night_price,2019-12,84.2531,A,euros
