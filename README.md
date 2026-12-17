@@ -7,7 +7,7 @@
 | Файл или папка | Содержимое |
 |---|---|
 | `coursework.docx` | Пояснительная записка. Перечень электронных материалов приведён в приложении В. |
-| `Туризм_сезонность_с_комментариями.ipynb` | Код исследования, таблицы и графики. В комплекте для защиты файл может называться `Туризм_сезонность.ipynb`. |
+| `Туризм_сезонность.ipynb` | Код исследования, таблицы и графики. |
 | `prepared/Дашборд_сезонность.html` | Интерактивный дашборд из семи разделов. Открывается в браузере после распаковки архива. |
 | `inputs/` | Исходные туристические и погодные выгрузки, финский XML и текстовые материалы. |
 | `prepared/` | Итоговая таблица, результаты анализа и моделирования, рисунки и замеры времени. |
@@ -25,14 +25,13 @@ python -m pip install -r requirements.txt
 
 Откройте ноутбук в Jupyter и выполните все ячейки сверху вниз. Исходные выгрузки уже сохранены в проекте, поэтому заново запрашивать их через API не требуется.
 
-Для запуска из терминала можно выполнить `python rebuild.py`. Скрипт ищет файл `Туризм_сезонность.ipynb`. Если в вашей копии ноутбук называется `Туризм_сезонность_с_комментариями.ipynb`, для запуска скрипта переименуйте его в `Туризм_сезонность.ipynb`.
-
+Для запуска из терминала можно выполнить `python rebuild.py`. Скрипт ищет файл `Туризм_сезонность.ipynb`.
 После выполнения ноутбука для отдельной сверки авиапиков можно запустить `python pilots/check_air_5yr.py`, а для повторения замеров времени - `python pilots/benchmark_models.py`. Исходные замеры из записки сохранены в `prepared/benchmark_report.csv`. Время повторного запуска зависит от компьютера.
 
 ## Источники данных
 
 - **Таиланд.** Данные Министерства туризма и спорта Таиланда о внутренних и зарубежных посещениях находятся в `inputs/tourism_data.zip` в файле `thailand_mots.json`. В государственном каталоге для этой выгрузки указана лицензия Open Data Common (G0). [Карточка выгрузки](https://data.go.th/en/dataset/trend_domestic_tourists) · [Условия лицензии G0](https://gdhelppage.gdcatalog.go.th/p00_03_new7.html)
 - **Финляндия.** Таблица 116v содержит статистику ночёвок и прибытий и хранится в `inputs/tourism_missing_sources.zip`. Таблица 11ix о вместимости и загрузке хранится в исходном формате SDMX-XML в `inputs/occupancy/statfin_11ix.xml`. [Таблица 116v](https://visitfinland.stat.fi/PXWeb/pxweb/en/VisitFinland/VisitFinland__Majoitustilastot/116v.px/) · [Таблица 11ix](https://pxdata.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__matk/11ix.px/) · [Условия использования Statistics Finland](https://stat.fi/en/services/statistical-data-services/open-data-and-interfaces)
-- **Погода.** Источник — Open-Meteo Historical Weather API, данные предоставлены по лицензии CC BY 4.0. Исходные JSON хранятся в `inputs/tourism_data.zip`. В работе погодные измерения агрегированы по месяцам. [Документация Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) · [Лицензия](https://open-meteo.com/en/licence)
-- **Текстовые материалы.** Доклад Rantala и соавторов *Arctic Tourism in Times of Change: Seasonality* хранится в `inputs/rantala_2019.pdf`, аннотации — в `inputs/lapland_text.csv`. Даты Йи Пэн и ссылки на программы фестиваля приведены в `inputs/yi_peng_dates.csv`. [Доклад и сведения о лицензии](https://doi.org/10.6027/TN2019-528)
+- **Погода.** Источник - Open-Meteo Historical Weather API, данные предоставлены по лицензии CC BY 4.0. Исходные JSON хранятся в `inputs/tourism_data.zip`. В работе погодные измерения агрегированы по месяцам. [Документация Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) · [Лицензия](https://open-meteo.com/en/licence)
+- **Текстовые материалы.** Доклад Rantala и соавторов *Arctic Tourism in Times of Change: Seasonality* хранится в `inputs/rantala_2019.pdf`, аннотации - в `inputs/lapland_text.csv`. Даты Йи Пэн и ссылки на программы фестиваля приведены в `inputs/yi_peng_dates.csv`. [Доклад и сведения о лицензии](https://doi.org/10.6027/TN2019-528)
 - **Авиаприбывшие.** Для дополнительной сверки использованы данные Eurostat по маршрутам и данные Statistics Finland по аэропортам за 2019 год. Выгрузки хранятся в `pilots/`. [Eurostat, avia_par_fi](https://ec.europa.eu/eurostat/databrowser/view/avia_par_fi/default/table) · [Statistics Finland, 12ib](https://statfin.stat.fi/PxWeb/pxweb/en/StatFin/StatFin__ilma/12ib.px/)
